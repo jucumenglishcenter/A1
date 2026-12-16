@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reto del tema · A1 · Módulo 1 · JUCUM English Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<!-- 🌳 RETO-DEL-TEMA (16-dic-2026 · A1 · Módulo 1) · Riego de «Mi bosque»: 5 preguntas tipo examen de UN tema (escucha, lectura con
+     paráfrasis, encontrar el error, construir con fichas trampa, unir oraciones escribiendo). Florece con 4/5 (80 %).
+     Uso: index.html?t=<id del Transform> (ver las claves del BANCO). La plataforma añade jucum_uid/jucum_mod/jucum_act=riego-<id>. -->
+<style>
+:root{--lp:#2EA84B;--ld:#1B5E20;--ll:#DFF5E3;--lm:#9FD3A2;--lg:linear-gradient(135deg,#43C062,#1F7A33);--tint:#F0F8F2;--text:#24302A;--soft:#66736B;--ok:#2E7D32;--okbg:#E8F5E9;--bad:#C62828;--badbg:#FDECEC;--sh:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.08)}
+[data-level="pre-a1"]{--lp:#F9A825;--ld:#8A4B00;--ll:#FFF6D0;--lm:#FFD966;--lg:linear-gradient(135deg,#F9A825,#EF7D00);--tint:#FFFAEB}
+[data-level="a1"]{--lp:#2196F3;--ld:#0D47A1;--ll:#E3F2FD;--lm:#90CAF9;--lg:linear-gradient(135deg,#1565C0,#2196F3);--tint:#F1F7FE}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--tint);color:var(--text);font-family:Nunito,system-ui,sans-serif;min-height:100vh}
+.mat{max-width:640px;margin:0 auto;min-height:100vh}
+.mhead{background:var(--lg);padding:14px 16px;display:flex;align-items:center;gap:11px;color:#fff;position:sticky;top:0;z-index:5}
+.mback{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.22);border:none;color:#fff;font-size:19px;cursor:pointer;flex:none}
+.mh-info{flex:1;min-width:0}.mh-info b{font-family:Fredoka,sans-serif;font-weight:600;font-size:16px;display:block;line-height:1.2}.mh-info span{font-size:11.5px;opacity:.92;font-weight:800}
+.mh-count{background:rgba(255,255,255,.25);padding:5px 12px;border-radius:14px;font-weight:900;font-size:13px;flex:none}
+.pbar{height:6px;background:rgba(0,0,0,.06)}.pfill{height:100%;background:var(--lp);width:0;transition:width .4s}
+.mbody{padding:16px 16px 48px;display:grid;gap:14px}
+.intro{background:#fff;border-radius:18px;padding:16px;box-shadow:var(--sh);display:grid;gap:10px}
+.intro h1{margin:0;font-family:Fredoka,sans-serif;font-weight:600;font-size:21px;color:var(--ld)}
+.intro p{margin:0;font-size:14px;font-weight:700;color:var(--soft);line-height:1.5}
+.fmts{display:grid;gap:6px;margin:2px 0}
+.fmts div{display:flex;gap:9px;align-items:center;font-weight:800;font-size:13.5px;background:var(--tint);border-radius:10px;padding:7px 10px}
+.btn{border:0;border-radius:13px;padding:13px 16px;font-family:inherit;font-weight:900;font-size:15px;color:#fff;background:var(--lg);cursor:pointer;min-height:48px;box-shadow:var(--sh)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.o{background:#fff;color:var(--ld);border:1.5px solid var(--lm)}
+.q{background:#fff;border-radius:18px;padding:16px;box-shadow:var(--sh);display:grid;gap:12px}
+.qtag{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:900;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
+.qtag .i{font-size:20px}
+.consigna{background:var(--ll);border:1px solid var(--lm);border-radius:11px;padding:10px 12px;font-size:14px;font-weight:800;color:var(--ld);line-height:1.45}
+.consigna small{display:block;font-weight:700;color:var(--soft);font-size:12px;margin-top:2px}
+.say{display:flex;gap:8px;flex-wrap:wrap}
+.say button{border:0;border-radius:12px;background:#2F7FBF;color:#fff;font-family:inherit;font-weight:900;font-size:14px;padding:11px 14px;cursor:pointer;min-height:46px}
+.say button.slow{background:#fff;color:#1E4E74;border:1.5px solid #8EC2EE}
+.txt{font-size:16px;font-weight:700;line-height:1.55;background:#FAFCF9;border-left:4px solid var(--lp);border-radius:8px;padding:10px 12px}
+.ask{font-weight:900;font-size:15px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;border:1.5px solid #DDE6DE;background:#fff;border-radius:12px;padding:11px 12px;font-family:inherit;font-weight:800;font-size:15px;color:var(--text);cursor:pointer;min-height:46px;line-height:1.35}
+.opt:hover{border-color:var(--lp)}
+.opt.ok{background:var(--okbg);border-color:#81C784;color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:#EF9A9A;color:var(--bad)}
+.opt:disabled{cursor:default}
+.segs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:16.5px;font-weight:800;line-height:1.5}
+.seg{border:0;border-bottom:3px solid var(--lm);background:#F6FBF6;border-radius:8px 8px 2px 2px;padding:6px 9px;font-family:inherit;font-weight:800;font-size:16px;color:var(--text);cursor:pointer}
+.seg.on{background:#FFF6D6;border-bottom-color:#E0A458}
+.seg.ok{background:var(--okbg);border-bottom-color:var(--ok)}.seg.bad{background:var(--badbg);border-bottom-color:var(--bad)}
+.noerr{justify-self:start;border:1.5px dashed #B9C7BC;background:#fff;border-radius:11px;padding:9px 13px;font-family:inherit;font-weight:900;font-size:14px;color:var(--soft);cursor:pointer;min-height:44px}
+.noerr.on{border-style:solid;border-color:#E0A458;background:#FFF6D6;color:#7A4300}
+.noerr.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}.noerr.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.line{min-height:52px;border:2px dashed var(--lm);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#FBFDFB}
+.line:empty::before{content:'Toca las fichas en orden';color:#A8B3AB;font-weight:700;font-size:13px;font-style:italic}
+.tiles{display:flex;flex-wrap:wrap;gap:7px}
+.tile{border:1.5px solid var(--lm);background:#fff;border-radius:10px;padding:8px 12px;font-family:inherit;font-weight:900;font-size:15.5px;color:var(--ld);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.08);min-height:42px}
+.tile.used{opacity:.3;pointer-events:none}
+.pair{display:grid;gap:6px}
+.pair div{background:#FAFCF9;border:1px solid #E3EBE4;border-radius:10px;padding:9px 11px;font-weight:800;font-size:15px}
+.use{justify-self:start;background:#FFF6D6;border:1px solid #EED67A;color:#7A5200;border-radius:9px;padding:5px 10px;font-weight:900;font-size:13px}
+textarea{width:100%;min-height:76px;border:1.5px solid var(--lm);border-radius:12px;padding:11px;font-family:inherit;font-weight:700;font-size:16px;color:var(--text);resize:vertical;outline:none}
+textarea:focus{border-color:var(--lp);background:#FFFDF6}
+.fb{border-radius:12px;padding:11px 12px;font-weight:800;font-size:14px;line-height:1.5}
+.fb.ok{background:var(--okbg);color:#1B5E20;border:1px solid #A5D6A7}.fb.bad{background:var(--badbg);color:#8E1B1B;border:1px solid #EF9A9A}
+.fb .ans{display:block;margin-top:5px;color:var(--text);font-weight:900}
+.fb .sc{display:block;margin-top:5px;font-weight:700;color:var(--soft);font-style:italic}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .btn{flex:1}
+.end{background:#fff;border-radius:18px;padding:20px 16px;box-shadow:var(--sh);display:grid;gap:12px;text-align:center}
+.end .em{font-size:56px;line-height:1}
+.end h2{margin:0;font-family:Fredoka,sans-serif;font-weight:600;font-size:23px;color:var(--ld)}
+.end .big{font-family:Fredoka,sans-serif;font-size:40px;font-weight:600;color:var(--ld)}
+.end p{margin:0;font-weight:700;font-size:14.5px;color:var(--soft);line-height:1.5}
+.dots{display:flex;justify-content:center;gap:7px}.dots span{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;font-size:14px}
+.dots .y{background:var(--ok)}.dots .n{background:#E57373}
+.err{background:#fff;border-radius:16px;padding:18px;box-shadow:var(--sh);font-weight:800;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-level="a1">
+<div class="mat">
+  <div class="mhead"><button class="mback" type="button" aria-label="Volver" onclick="volver()">←</button>
+    <div class="mh-info"><b id="hT">🎯 Reto del tema</b><span id="hS">A1 · Módulo 1 · Riego de Mi bosque</span></div>
+    <div class="mh-count" id="hC">0/5</div></div>
+  <div class="pbar"><div class="pfill" id="pf"></div></div>
+  <div class="mbody" id="app"></div>
+</div>
+<script>
+/* ───────── BANCO · 2 preguntas por formato y por tema (cada intento toma 1 de cada formato) ─────────
+   L = escucha · R = lectura (paráfrasis/verdadero) · E = encuentra el error · B = construye (con fichas trampa) · J = une las oraciones
+   En J, "(a|b)" marca variantes aceptadas y "(a|)" algo opcional. Se ignoran mayúsculas, puntuación y contracciones. */
+const BANK = {
+ 't1-tr': { n:'T1 · Imperatives',
+  L:[{say:'Don\'t use your phone in class. Turn it off and put it in your bag.',q:'What should students do with their phones?',o:['Turn them off and put them away','Use them in class','Give them to the teacher'],a:0,why:'«Turn it off and put it in your bag» = apágalo y guárdalo.'},
+     {say:'Go straight, then turn left at the bank. The pharmacy is on your right.',q:'Where do you turn left?',o:['At the bank','At the pharmacy','At the school'],a:0,why:'«turn left at the bank».'}],
+  R:[{txt:'Please don\'t walk on the grass. Use the path.',q:'Which sentence means the same?',o:['Walk on the path, not on the grass.','You can walk on the grass.','The path is closed.'],a:0,why:'«don\'t walk on the grass» = no pises el pasto.'},
+     {txt:'Wash your hands before you eat. Don\'t forget!',q:'Which sentence is TRUE?',o:['You should wash your hands first, then eat.','You wash your hands after eating.','It is not important to wash your hands.'],a:0,why:'«before you eat» = antes de comer.'}],
+  E:[{p:['Not','open','the window, please. It\'s cold.'],bad:0,fix:'Don\'t open the window, please. It\'s cold.',why:'Imperativo negativo: «Don\'t» + verbo.'},
+     {p:['Please','sit down','and open your books.'],bad:-1,fix:'',why:'Está bien: imperativos «sit down» y «open».'}],
+  B:[{cue:'No llegues tarde mañana.',t:['Don\'t','be','late','tomorrow.'],x:['Not','are'],ans:['Don\'t be late tomorrow.'],why:'Don\'t + be.'},
+     {cue:'Por favor, cierra la puerta.',t:['Please','close','the','door.'],x:['closes','to'],ans:['Please close the door.'],why:'Imperativo: verbo base sin sujeto.'}],
+  J:[{c:'Escribe una instrucción para tu amigo: que NO toque el perro.',s:['The dog is not friendly.'],use:'Don\'t',ans:['(Don\'t|Do not) touch the dog( please|).','Please (don\'t|do not) touch the dog.'],why:'Don\'t + verbo base.'},
+     {s:['You want to go to the park.','First you cross the street. Then you turn right.'],use:'and',ans:['Cross the street and (then |)turn right.'],why:'Instrucciones = imperativos unidos con «and».'}]},
+ 't2-tr': { n:'T2 · Articles',
+  L:[{say:'I have an appointment with a doctor at the hospital near my house.',q:'Where is the appointment?',o:['At the hospital','At the school','At home'],a:0,why:'«at the hospital near my house» = un hospital en particular.'},
+     {say:'My cousin is an engineer and her husband is a nurse.',q:'What is the husband\'s job?',o:['Nurse','Engineer','Doctor'],a:0,why:'Profesiones: «an engineer», «a nurse».'}],
+  R:[{txt:'I bought a shirt and a jacket. The shirt was cheap, but the jacket was expensive.',q:'What was expensive?',o:['The jacket','The shirt','Both'],a:0,why:'«the jacket was expensive».'},
+     {txt:'The Amazon is the biggest river in Peru.',q:'Which sentence is TRUE?',o:['There is no river in Peru bigger than the Amazon.','The Amazon is a small river.','The Amazon is a city.'],a:0,why:'Ríos llevan «the»: the Amazon.'}],
+  E:[{p:['She works','as a architect','in Lima.'],bad:1,fix:'She works as an architect in Lima.',why:'Antes de sonido vocal → «an architect».'},
+     {p:['I play','the football','with my friends.'],bad:1,fix:'I play football with my friends.',why:'Con deportes no usamos «the».'}],
+  B:[{cue:'Esperé una hora en el banco.',t:['I','waited','an','hour','at','the','bank.'],x:['a','on'],ans:['I waited an hour at the bank.'],why:'hour suena con vocal → an hour; el banco en particular → the bank.'},
+     {cue:'La luna está muy brillante esta noche.',t:['The','moon','is','very','bright','tonight.'],x:['A','An'],ans:['The moon is very bright tonight.'],why:'Solo hay una luna → the.'}],
+  J:[{s:['I saw a dog in the street.','The dog was very small.'],use:'the',ans:['I saw a dog in the street (and |)the dog was very small.','The dog that I saw in the street was very small.','The dog I saw in the street was very small.'],why:'Primera vez «a dog», después «the dog».'},
+     {s:['My mother has a job.','She works at a university. She teaches.'],use:'a',ans:['My mother is a teacher at a university.','My mother is a university teacher.','My mother teaches at a university.'],why:'Profesión → a teacher.'}]},
+ 't3-tr': { n:'T3 · There is/are + To be',
+  L:[{say:'There are two bedrooms in the apartment, but there isn\'t a garden.',q:'What doesn\'t the apartment have?',o:['A garden','Bedrooms','A kitchen'],a:0,why:'«there isn\'t a garden» = no hay jardín.'},
+     {say:'Is there a bus to the airport? Yes, there is. It\'s every thirty minutes.',q:'How often is the bus?',o:['Every thirty minutes','Every hour','Once a day'],a:0,why:'«every thirty minutes».'}],
+  R:[{txt:'My office is on the third floor. There are five desks and there is a small kitchen. My boss is very friendly.',q:'Which sentence is TRUE?',o:['There is a kitchen in the office.','The office is on the first floor.','There are fifteen desks.'],a:0,why:'«there is a small kitchen».'},
+     {txt:'There aren\'t any students in the classroom. They are in the yard.',q:'Which sentence means the same?',o:['The classroom is empty because the students are outside.','The students are in the classroom.','There is one student in the classroom.'],a:0,why:'«There aren\'t any students» = no hay alumnos.'}],
+  E:[{p:['There','is','many people at the market today.'],bad:1,fix:'There are many people at the market today.',why:'«many people» es plural → there are.'},
+     {p:['The rooms','are','clean, and there is a TV.'],bad:-1,fix:'',why:'Está bien.'}],
+  B:[{cue:'¿Hay un cajero automático cerca?',t:['Is','there','an','ATM','near','here?'],x:['Are','it'],ans:['Is there an ATM near here?'],why:'Is there + an + singular.'},
+     {cue:'Las tiendas están cerradas hoy.',t:['The','shops','are','closed','today.'],x:['is','there'],ans:['The shops are closed today.'],why:'shops (plural) → are.'}],
+  J:[{s:['My town has a big plaza.','The plaza is very beautiful.'],use:'there is … it is',ans:['There is a big plaza in my town and it is very beautiful.','In my town there is a big plaza and it is very beautiful.','There is a big plaza in my town it is very beautiful.'],why:'«there is» presenta; «it is» describe.'},
+     {s:['The hotel has three restaurants.','They are expensive.'],use:'there are',ans:['There are three restaurants in the hotel and they are expensive.','There are three (expensive |)restaurants in the hotel( and they are expensive|).','In the hotel there are three restaurants and they are expensive.'],why:'plural → there are … they are.'}]},
+ 't4-tr': { n:'T4 · Wh-questions in the past',
+  L:[{say:'Where did you go on vacation? We went to Arequipa and stayed for a week.',q:'How long did they stay?',o:['A week','A month','Two days'],a:0,why:'«stayed for a week».'},
+     {say:'What did you buy at the market? I bought some fruit and a new bag.',q:'What did the speaker buy?',o:['Fruit and a bag','Shoes','Nothing'],a:0,why:'«I bought some fruit and a new bag».'}],
+  R:[{txt:'— Why did you call the doctor? — Because my son had a fever.',q:'Which sentence is TRUE?',o:['The son was sick.','The speaker was sick.','The doctor called the speaker.'],a:0,why:'«my son had a fever» = tenía fiebre.'},
+     {txt:'— When did the meeting start? — It started at nine, but I arrived at ten.',q:'Which sentence means the same?',o:['The speaker arrived one hour late.','The meeting started at ten.','The speaker arrived early.'],a:0,why:'Empezó a las 9 y llegó a las 10.'}],
+  E:[{p:['What','did you','ate for dinner?'],bad:2,fix:'What did you eat for dinner?',why:'Después de did, el verbo va en forma base: «eat».'},
+     {p:['Where','you went','last weekend?'],bad:1,fix:'Where did you go last weekend?',why:'Pregunta en pasado: Where + did + you + go.'}],
+  B:[{cue:'¿A quién viste en la fiesta?',t:['Who','did','you','see','at','the','party?'],x:['saw','do'],ans:['Who did you see at the party?'],why:'did + verbo base (see).'},
+     {cue:'¿Cuándo llegó tu hermana?',t:['When','did','your','sister','arrive?'],x:['arrived','does'],ans:['When did your sister arrive?'],why:'When + did + sujeto + verbo base.'}],
+  J:[{c:'Escribe la pregunta para esta respuesta (usa What time).',s:['— …?','— I got up at six thirty.'],use:'What time …?',ans:['What time did you get up?'],why:'What time + did + you + get up.'},
+     {c:'Escribe la pregunta para esta respuesta (usa Where).',s:['— …?','— They had lunch at a small restaurant.'],use:'Where …?',ans:['Where did they have lunch?'],why:'Where + did + they + have.'}]},
+ 't5-tr': { n:'T5 · Past Continuous + Past Simple vs Continuous',
+  L:[{say:'I was cooking dinner when the lights went out.',q:'What happened while the speaker was cooking?',o:['The lights went out.','The phone rang.','The food burned.'],a:0,why:'Acción larga «was cooking» interrumpida por «went out».'},
+     {say:'At eight o\'clock yesterday, my kids were doing their homework and I was washing the dishes.',q:'What were the kids doing at eight?',o:['Homework','The dishes','Watching TV'],a:0,why:'«were doing their homework».'}],
+  R:[{txt:'While Rosa was walking to work, she saw an old friend. They talked for ten minutes.',q:'Which sentence is TRUE?',o:['Rosa met her friend on the way to work.','Rosa was at work when she saw her friend.','Rosa didn\'t talk to her friend.'],a:0,why:'«While Rosa was walking to work, she saw…».'},
+     {txt:'It was raining when we left the house, so we took an umbrella.',q:'Which sentence means the same?',o:['The rain started before they left.','It started to rain after they arrived.','They didn\'t need an umbrella.'],a:0,why:'Ya estaba lloviendo (was raining) cuando salieron.'}],
+  E:[{p:['When the teacher came in,','the students was talking','loudly.'],bad:1,fix:'When the teacher came in, the students were talking loudly.',why:'students (plural) → were talking.'},
+     {p:['I','was reading','when my phone rang.'],bad:-1,fix:'',why:'Está bien: acción larga + interrupción.'}],
+  B:[{cue:'Ella estaba durmiendo cuando llamé.',t:['She','was','sleeping','when','I','called.'],x:['were','calling'],ans:['She was sleeping when I called.'],why:'was + -ing (larga) / called (corta).'},
+     {cue:'¿Qué estabas haciendo a las nueve?',t:['What','were','you','doing','at','nine?'],x:['did','was'],ans:['What were you doing at nine?'],why:'you → were + -ing.'}],
+  J:[{s:['I was driving to work.','I saw an accident.'],use:'when',ans:['I was driving to work when I saw an accident.','When I was driving to work I saw an accident.'],why:'Acción larga (was driving) + corta (saw).'},
+     {s:['My father was watching TV.','My mother came home.'],use:'while',ans:['My mother came home while my father was watching TV.','While my father was watching TV my mother came home.'],why:'«while» + acción larga.'}]},
+ 't6-tr': { n:'T6 · Modals + Will / Probably / Might',
+  L:[{say:'Take an umbrella. It might rain this afternoon.',q:'Is it going to rain?',o:['Maybe','Definitely','No'],a:0,why:'«might» = puede que (no es seguro).'},
+     {say:'Don\'t worry, I will call you when I arrive. I\'ll probably be there at six.',q:'When will the speaker probably arrive?',o:['At six','At seven','Tomorrow'],a:0,why:'«probably be there at six».'}],
+  R:[{txt:'You must wear a helmet on a motorcycle. You should also wear gloves.',q:'Which sentence is TRUE?',o:['A helmet is necessary; gloves are a good idea.','Gloves are necessary; a helmet is a good idea.','You can\'t wear gloves.'],a:0,why:'must = obligación; should = consejo.'},
+     {txt:'Prices will probably go up next year.',q:'Which sentence means the same?',o:['Prices are likely to be higher next year.','Prices will go down next year.','Prices never change.'],a:0,why:'«will probably» = es probable.'}],
+  E:[{p:['You','should to','drink more water.'],bad:1,fix:'You should drink more water.',why:'Después de should, el verbo va sin «to».'},
+     {p:['I','might go','to the party, but I\'m not sure.'],bad:-1,fix:'',why:'Está bien: might + verbo base.'}],
+  B:[{cue:'Probablemente lloverá mañana.',t:['It','will','probably','rain','tomorrow.'],x:['rains','might to'],ans:['It will probably rain tomorrow.'],why:'will + probably + verbo base.'},
+     {cue:'No debes fumar aquí.',t:['You','mustn\'t','smoke','here.'],x:['to','smoking'],ans:['You mustn\'t smoke here.'],why:'mustn\'t + verbo base.'}],
+  J:[{s:['I am not sure.','Maybe I go to the beach on Sunday.'],use:'might',ans:['I might go to the beach on Sunday.','On Sunday I might go to the beach.'],why:'Posibilidad → might + verbo base.'},
+     {s:['You are very tired.','My advice: go to bed early.'],use:'should',ans:['You should go to bed early.','You are very tired (so |)you should go to bed early.'],why:'Consejo → should + verbo base.'}]},
+};
+const FMT = {
+  L:{i:'🎧',n:'Escucha',c:'Escucha y elige la respuesta correcta.',e:'Listen and choose the correct answer.'},
+  R:{i:'📖',n:'Lectura',c:'Lee y elige la opción correcta.',e:'Read and choose.'},
+  E:{i:'🔍',n:'Encuentra el error',c:'Toca la parte que tiene el error. Si todo está bien, toca «No tiene error».',e:'Find the mistake.'},
+  B:{i:'🧩',n:'Construye',c:'Ordena las fichas para formar la oración. ¡Cuidado: sobran fichas trampa!',e:'Build the sentence. Some tiles are traps.'},
+  J:{i:'✍️',n:'Une las oraciones',c:'Escribe UNA sola oración que una las dos ideas. Usa la palabra indicada.',e:'Join the sentences.'},
+};
+const ORDER = ['L','R','E','B','J'], PASS = 80;
+
+/* ───────── utilidades ───────── */
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const CONTR = [[/\bcan't\b/g,'can not'],[/\bcannot\b/g,'can not'],[/\bwon't\b/g,'will not'],[/\b(\w+)n't\b/g,'$1 not'],[/\bi'm\b/g,'i am'],[/\b(he|she|it|that|there|what|who)'s\b/g,'$1 is'],[/\b(\w+)'re\b/g,'$1 are'],[/\b(\w+)'ll\b/g,'$1 will'],[/\b(\w+)'ve\b/g,'$1 have'],[/\b(\w+)'d\b/g,'$1 would']];
+function norm(s) {
+  s = String(s || '').toLowerCase().replace(/[’‘`´]/g, "'");
+  CONTR.forEach(([r, v]) => { s = s.replace(r, v); });
+  s = s.replace(/(\w)'s\b/g, '$1 is');   // «my father's cooking» = «my father is cooking» (y los posesivos se tratan igual en ambos lados)
+  return s.replace(/\$/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function expand(p) {   // "(a|b) c( d|)" → todas las variantes
+  const m = p.match(/\(([^()]*)\)/);
+  if (!m) return [p];
+  return m[1].split('|').flatMap(alt => expand(p.slice(0, m.index) + alt + p.slice(m.index + m[0].length)));
+}
+function accepts(list, input, strict) {
+  if (strict) { const t = x => String(x || '').replace(/[’‘`´]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').replace(/\s([.,?!;:])/g, '$1').trim(); const n = t(input); return list.some(a => expand(a).some(v => t(v) === n)); }
+  const n = norm(input); return list.some(a => expand(a).some(v => norm(v) === n)); }
+function firstAns(list) { return expand(list[0])[0].replace(/\s+/g, ' ').replace(/\s([.,?!])/g, '$1'); }
+let VOICE = null;
+function pickVoice() { try { const vs = speechSynthesis.getVoices(); VOICE = vs.find(v => /en[-_]US/i.test(v.lang) && /Google|Samantha|Aria|Jenny|Natural/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null; } catch (e) {} }
+try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch (e) {}
+function speak(t, slow) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; if (VOICE) u.voice = VOICE; u.rate = slow ? .68 : (document.body.dataset.level === 'pre-a1' ? .8 : .9); speechSynthesis.speak(u); return true; } catch (e) { return false; } }
+function volver() { if (document.referrer) location.href = document.referrer; else if (history.length > 1) history.back(); else location.href = 'https://jucum-english-center.netlify.app/'; }
+
+/* ───────── estado ───────── */
+const tid = new URLSearchParams(location.search).get('t') || '';
+const TOP = BANK[tid];
+let QS = [], cur = 0, hits = [], answered = false;
+function pick() { QS = ORDER.map(f => ({ f, d: TOP[f][Math.floor(Math.random() * TOP[f].length)] })); cur = 0; hits = []; }
+function bar() { $('#hC').textContent = (QS.length ? Math.min(cur + 1, 5) : 0) + '/5'; $('#pf').style.width = (Math.min(cur, 5) / 5 * 100) + '%'; }
+
+function intro() {
+  $('#hT').textContent = '🎯 Reto · ' + TOP.n.replace(/^T\d+\s*·\s*/, '');
+  $('#app').innerHTML = `<div class="intro"><h1>🎯 Reto del tema · ${esc(TOP.n)}</h1>
+    <p>Riega tu arbolito con 5 preguntas como las del examen. Si aciertas <b>4 de 5</b>, ¡tu árbol florece 🌸 y el tema queda dominado!</p>
+    <div class="fmts">${ORDER.map(f => `<div><span>${FMT[f].i}</span>${FMT[f].n}</div>`).join('')}</div>
+    <p>Tómate tu tiempo: cada respuesta cuenta la primera vez que la marcas.</p>
+    <button class="btn" type="button" onclick="start()">Empezar el reto</button></div>`;
+  bar();
+}
+function start() { pick(); show(); }
+
+function show() {
+  answered = false; bar();
+  const { f, d } = QS[cur], F = FMT[f];
+  let h = `<div class="q"><div class="qtag"><span class="i">${F.i}</span>${cur + 1}/5 · ${d.c ? 'Escribe' : F.n}</div><div class="consigna">${esc(d.c || F.c)}<small>${d.c ? 'Write.' : F.e}</small></div>`;
+  if (f === 'L') {
+    h += `<div class="say"><button type="button" onclick="speak(QS[cur].d.say)">🔊 Escuchar</button><button type="button" class="slow" onclick="speak(QS[cur].d.say,true)">🐢 Más lento</button></div>
+      <div class="ask">${esc(d.q)}</div><div class="opts">${optBtns(d)}</div>`;
+  } else if (f === 'R') {
+    h += `<div class="txt">${esc(d.txt)}</div><div class="ask">${esc(d.q)}</div><div class="opts">${optBtns(d)}</div>`;
+  } else if (f === 'E') {
+    h += `<div class="segs">${d.p.map((s, i) => `<button type="button" class="seg" data-s="${i}" onclick="selSeg(${i})">${esc(s)}</button>`).join('')}</div>
+      <button type="button" class="noerr" data-s="-1" onclick="selSeg(-1)">✓ No tiene error</button>
+      <button class="btn" type="button" id="chk" disabled onclick="checkE()">Comprobar</button>`;
+  } else if (f === 'B') {
+    const tiles = shuf(d.t.concat(d.x)); QS[cur].tiles = tiles; QS[cur].line = [];
+    h += `<div class="consigna" style="background:#fff">🇪🇸 ${esc(d.cue)}</div><div class="line" id="line"></div>
+      <div class="tiles">${tiles.map((t, i) => `<button type="button" class="tile" data-t="${i}" onclick="addTile(${i})">${esc(t)}</button>`).join('')}</div>
+      <div class="row"><button class="btn o" type="button" onclick="clearLine()">↺ Borrar</button><button class="btn" type="button" id="chk" disabled onclick="checkB()">Comprobar</button></div>`;
+  } else {
+    h += `<div class="pair">${d.s.map((x, k) => `<div>${d.s.length > 1 && !d.c ? ['1️⃣', '2️⃣', '3️⃣'][k] + ' ' : ''}${esc(x)}</div>`).join('')}</div><span class="use">Usa: ${esc(d.use)}</span>
+      <textarea id="wr" placeholder="Escribe tu oración aquí…" autocomplete="off" autocapitalize="sentences" spellcheck="false" oninput="document.getElementById('chk').disabled=!this.value.trim()"></textarea>
+      <button class="btn" type="button" id="chk" disabled onclick="checkJ()">Comprobar</button>`;
+  }
+  h += `<div id="fb"></div></div>`;
+  $('#app').innerHTML = h; window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (f === 'L') setTimeout(() => speak(d.say), 350);
+}
+function optBtns(d) { const ord = shuf(d.o.map((_, i) => i)); QS[cur].ord = ord; return ord.map(i => `<button type="button" class="opt" data-o="${i}" onclick="checkO(${i})">${esc(d.o[i])}</button>`).join(''); }
+function feedback(ok, extra) {
+  if (answered) return; answered = true; hits[cur] = ok;
+  const d = QS[cur].d;
+  $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'bad'}">${ok ? '✅ ¡Correcto!' : '❌ No es correcto.'} ${esc(d.why)}${extra || ''}</div>
+    <div class="row" style="margin-top:10px"><button class="btn" type="button" onclick="next()">${cur < 4 ? 'Siguiente →' : 'Ver mi resultado'}</button></div>`;
+  document.querySelectorAll('.opt,.seg,.noerr,.tile,#chk').forEach(b => { b.disabled = true; });
+  const t = $('#wr'); if (t) t.disabled = true;
+  setTimeout(() => { const el = $('#fb'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 60);
+}
+function checkO(i) {
+  if (answered) return; const d = QS[cur].d, ok = i === d.a;
+  document.querySelectorAll('.opt').forEach(b => { const o = +b.dataset.o; if (o === d.a) b.classList.add('ok'); else if (o === i) b.classList.add('bad'); });
+  feedback(ok, QS[cur].f === 'L' ? `<span class="sc">🔊 “${esc(d.say)}”</span>` : '');
+}
+let segSel = null;
+function selSeg(i) { if (answered) return; segSel = i; document.querySelectorAll('.seg,.noerr').forEach(b => b.classList.toggle('on', +b.dataset.s === i)); $('#chk').disabled = false; }
+function checkE() {
+  const d = QS[cur].d, ok = segSel === d.bad;
+  document.querySelectorAll('.seg,.noerr').forEach(b => { const s = +b.dataset.s; b.classList.remove('on'); if (s === d.bad) b.classList.add('ok'); else if (s === segSel) b.classList.add('bad'); });
+  feedback(ok, d.bad >= 0 ? `<span class="ans">✔ ${esc(d.fix)}</span>` : ''); segSel = null;
+}
+function drawLine() { const q = QS[cur]; $('#line').innerHTML = q.line.map((ti, k) => `<button type="button" class="tile" onclick="rmTile(${k})">${esc(q.tiles[ti])}</button>`).join(''); document.querySelectorAll('.tiles .tile').forEach(b => b.classList.toggle('used', q.line.includes(+b.dataset.t))); $('#chk').disabled = !q.line.length; }
+function addTile(i) { if (answered) return; const q = QS[cur]; if (!q.line.includes(i)) q.line.push(i); drawLine(); }
+function rmTile(k) { if (answered) return; QS[cur].line.splice(k, 1); drawLine(); }
+function clearLine() { if (answered) return; QS[cur].line = []; drawLine(); }
+function checkB() { const q = QS[cur], s = q.line.map(i => q.tiles[i]).join(' '); feedback(accepts(q.d.ans, s, q.d.strict), `<span class="ans">✔ ${esc(firstAns(q.d.ans))}</span>`); }
+function checkJ() { const d = QS[cur].d, v = $('#wr').value; feedback(accepts(d.ans, v, d.strict), `<span class="ans">✔ ${esc(firstAns(d.ans))}</span>`); }
+function next() { cur++; if (cur < 5) show(); else end(); }
+
+function end() {
+  bar();
+  const n = hits.filter(Boolean).length, pct = n * 20, ok = pct >= PASS;
+  $('#app').innerHTML = `<div class="end"><div class="em">${ok ? '🌸' : '💧'}</div>
+    <h2>${ok ? '¡Tu árbol floreció!' : 'Tu arbolito necesita un poco más de agua'}</h2>
+    <div class="big">${n}/5</div>
+    <div class="dots">${hits.map((h, i) => `<span class="${h ? 'y' : 'n'}">${i + 1}</span>`).join('')}</div>
+    <p>${ok ? 'Dominaste este tema: ya cuenta en tu avance y te prepara para el examen. Vuelve a <b>🌳 Mi bosque</b> para leer la frase que ahora puedes entender.'
+            : 'Necesitas 4 de 5 para que florezca. Repasa el Resumen del tema y vuelve a intentarlo: cada intento trae preguntas distintas.'}</p>
+    <div class="row">${ok ? '' : '<button class="btn o" type="button" onclick="start()">Intentar otra vez</button>'}<button class="btn" type="button" onclick="volver()">Volver a la plataforma</button></div></div>`;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  try { window.JUCUM_OWN_PANEL = true; window.dispatchEvent(new CustomEvent('jucum:done', { detail: { score: pct, pass: PASS, finished: ok } })); } catch (e) {}
+}
+
+if (!TOP) $('#app').innerHTML = '<div class="err">😕 No encontramos este reto. Vuelve a 🌳 Mi bosque e intenta otra vez.</div>';
+else intro();
+</script>
+<script src="https://jucum-english-center.netlify.app/jucum-connect.js"></script>
+</body>
+</html>
