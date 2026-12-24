@@ -1,0 +1,265 @@
+{
+  "nota": "Referencia para armar los catálogos nuevos de A1. No se importa tal cual: faltan las prácticas de cada tema.",
+  "modulos": [
+    {
+      "module": "Daily life and responsibilities",
+      "emoji": "🌅",
+      "level": "a1",
+      "summaries": [
+        {
+          "id": "a1-adverbs-of-frequency-sum",
+          "type": "summary",
+          "name": "Resumen · Adverbs of frequency",
+          "group": "T1 · Adverbs of frequency",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/adverbs-of-frequency.html"
+        },
+        {
+          "id": "a1-negatives-and-questions-sum",
+          "type": "summary",
+          "name": "Resumen · Negatives and questions",
+          "group": "T2 · Negatives and questions",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/negatives-and-questions.html"
+        },
+        {
+          "id": "a1-routine-or-now-sum",
+          "type": "summary",
+          "name": "Resumen · Routine or now?",
+          "group": "T3 · Routine or now?",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/routine-or-now.html"
+        },
+        {
+          "id": "a1-have-to-sum",
+          "type": "summary",
+          "name": "Resumen · Have to, don’t have to",
+          "group": "T4 · Have to, don’t have to",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/have-to.html"
+        },
+        {
+          "id": "a1-should-sum",
+          "type": "summary",
+          "name": "Resumen · Should, shouldn’t",
+          "group": "T5 · Should, shouldn’t",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/should.html"
+        },
+        {
+          "id": "a1-prepositions-of-time-sum",
+          "type": "summary",
+          "name": "Resumen · Before, after, from… to",
+          "group": "★ Before, after, from… to",
+          "spotlight": true,
+          "pass": 75,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/prepositions-of-time.html"
+        }
+      ]
+    },
+    {
+      "module": "Places",
+      "emoji": "🗺️",
+      "level": "a1",
+      "summaries": [
+        {
+          "id": "a1-there-is-are-places-sum",
+          "type": "summary",
+          "name": "Resumen · There is, there are: places",
+          "group": "T1 · There is, there are: places",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/there-is-are-places.html"
+        },
+        {
+          "id": "a1-instructions-directions-sum",
+          "type": "summary",
+          "name": "Resumen · Instructions and directions",
+          "group": "T2 · Instructions and directions",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/instructions-directions.html"
+        },
+        {
+          "id": "a1-comparatives-sum",
+          "type": "summary",
+          "name": "Resumen · Comparatives",
+          "group": "T3 · Comparatives",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/comparatives.html"
+        },
+        {
+          "id": "a1-superlatives-sum",
+          "type": "summary",
+          "name": "Resumen · Superlatives",
+          "group": "T4 · Superlatives",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/superlatives.html"
+        },
+        {
+          "id": "a1-object-pronouns-sum",
+          "type": "summary",
+          "name": "Resumen · Me, him, her, them",
+          "group": "★ Me, him, her, them",
+          "spotlight": true,
+          "pass": 75,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/object-pronouns.html"
+        }
+      ]
+    },
+    {
+      "module": "Shopping, food and services",
+      "emoji": "🛍️",
+      "level": "a1",
+      "summaries": [
+        {
+          "id": "a1-some-any-sum",
+          "type": "summary",
+          "name": "Resumen · A, an, some, any",
+          "group": "T1 · A, an, some, any",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/some-any.html"
+        },
+        {
+          "id": "a1-how-much-how-many-sum",
+          "type": "summary",
+          "name": "Resumen · How much, how many",
+          "group": "T2 · How much, how many",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/how-much-how-many.html"
+        },
+        {
+          "id": "a1-requests-offers-sum",
+          "type": "summary",
+          "name": "Resumen · Requests and offers",
+          "group": "T3 · Requests and offers",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/requests-offers.html"
+        },
+        {
+          "id": "a1-possessives-sum",
+          "type": "summary",
+          "name": "Resumen · Mine, yours, whose",
+          "group": "T4 · Mine, yours, whose",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/possessives.html"
+        }
+      ]
+    },
+    {
+      "module": "Past events",
+      "emoji": "📸",
+      "level": "a1",
+      "summaries": [
+        {
+          "id": "a1-was-were-ago-sum",
+          "type": "summary",
+          "name": "Resumen · Was, were, ago",
+          "group": "T1 · Was, were, ago",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/was-were-ago.html"
+        },
+        {
+          "id": "a1-past-regular-sum",
+          "type": "summary",
+          "name": "Resumen · Regular past: -ed",
+          "group": "T2 · Regular past: -ed",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/past-regular.html"
+        },
+        {
+          "id": "a1-past-irregular-sum",
+          "type": "summary",
+          "name": "Resumen · Irregular past",
+          "group": "T3 · Irregular past",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/past-irregular.html"
+        },
+        {
+          "id": "a1-did-didnt-sum",
+          "type": "summary",
+          "name": "Resumen · Did and didn’t",
+          "group": "T4 · Did and didn’t",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/did-didnt.html"
+        },
+        {
+          "id": "a1-wh-questions-past-sum",
+          "type": "summary",
+          "name": "Resumen · Where did you go?",
+          "group": "T5 · Where did you go?",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/wh-questions-past.html"
+        }
+      ]
+    },
+    {
+      "module": "Plans and invitations",
+      "emoji": "📅",
+      "level": "a1",
+      "summaries": [
+        {
+          "id": "a1-going-to-sum",
+          "type": "summary",
+          "name": "Resumen · Going to: plans",
+          "group": "T1 · Going to: plans",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/going-to.html"
+        },
+        {
+          "id": "a1-will-sum",
+          "type": "summary",
+          "name": "Resumen · Will: offers and promises",
+          "group": "T2 · Will: offers and promises",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/will.html"
+        },
+        {
+          "id": "a1-want-need-would-like-to-sum",
+          "type": "summary",
+          "name": "Resumen · Want to, need to, would like to",
+          "group": "T3 · Want to, need to, would like to",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/want-need-would-like-to.html"
+        },
+        {
+          "id": "a1-present-continuous-future-sum",
+          "type": "summary",
+          "name": "Resumen · I’m meeting Joe on Friday",
+          "group": "T4 · I’m meeting Joe on Friday",
+          "spotlight": false,
+          "pass": 78,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/present-continuous-future.html"
+        },
+        {
+          "id": "a1-invitations-sum",
+          "type": "summary",
+          "name": "Resumen · Let’s…! Would you like to…?",
+          "group": "★ Let’s…! Would you like to…?",
+          "spotlight": true,
+          "pass": 75,
+          "url": "https://jucumenglishcenter.github.io/A1/resumenes/invitations.html"
+        }
+      ]
+    }
+  ]
+}
