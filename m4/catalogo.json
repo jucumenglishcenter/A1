@@ -1,0 +1,170 @@
+{
+ "module": "Past events",
+ "emoji": "📸",
+ "level": "a1",
+ "topics": [
+  "Was, were, ago",
+  "Regular past: -ed",
+  "Irregular past",
+  "Did and didn’t",
+  "Where did you go?"
+ ],
+ "activities": [
+  {
+   "id": "a1-was-were-ago-sum",
+   "type": "summary",
+   "name": "Resumen · Was, were, ago",
+   "group": "T1 · Was, were, ago",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/was-were-ago.html"
+  },
+  {
+   "id": "a1-was-were-ago-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T1 · Was, were, ago",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/was-were-ago/fill.html"
+  },
+  {
+   "id": "a1-was-were-ago-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T1 · Was, were, ago",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/was-were-ago/identify.html"
+  },
+  {
+   "id": "a1-was-were-ago-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T1 · Was, were, ago",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/was-were-ago/transform.html"
+  },
+  {
+   "id": "a1-past-regular-sum",
+   "type": "summary",
+   "name": "Resumen · Regular past: -ed",
+   "group": "T2 · Regular past: -ed",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/past-regular.html"
+  },
+  {
+   "id": "a1-past-regular-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T2 · Regular past: -ed",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/past-regular/fill.html"
+  },
+  {
+   "id": "a1-past-regular-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T2 · Regular past: -ed",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/past-regular/identify.html"
+  },
+  {
+   "id": "a1-past-regular-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T2 · Regular past: -ed",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/past-regular/transform.html"
+  },
+  {
+   "id": "a1-past-irregular-sum",
+   "type": "summary",
+   "name": "Resumen · Irregular past",
+   "group": "T3 · Irregular past",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/past-irregular.html"
+  },
+  {
+   "id": "a1-past-irregular-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T3 · Irregular past",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/past-irregular/fill.html"
+  },
+  {
+   "id": "a1-past-irregular-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T3 · Irregular past",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/past-irregular/identify.html"
+  },
+  {
+   "id": "a1-past-irregular-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T3 · Irregular past",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/past-irregular/transform.html"
+  },
+  {
+   "id": "a1-did-didnt-sum",
+   "type": "summary",
+   "name": "Resumen · Did and didn’t",
+   "group": "T4 · Did and didn’t",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/did-didnt.html"
+  },
+  {
+   "id": "a1-did-didnt-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T4 · Did and didn’t",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/did-didnt/fill.html"
+  },
+  {
+   "id": "a1-did-didnt-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T4 · Did and didn’t",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/did-didnt/identify.html"
+  },
+  {
+   "id": "a1-did-didnt-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T4 · Did and didn’t",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/did-didnt/transform.html"
+  },
+  {
+   "id": "a1-wh-questions-past-sum",
+   "type": "summary",
+   "name": "Resumen · Where did you go?",
+   "group": "T5 · Where did you go?",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/wh-questions-past.html",
+   "antes": [
+    "Daily life and responsibilities|sum-wh-questions-past",
+    "Daily Life & Personal Routines|sum-wh-questions-past"
+   ]
+  },
+  {
+   "id": "a1-wh-questions-past-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T5 · Where did you go?",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/wh-questions-past/fill.html",
+   "antes": [
+    "Daily life and responsibilities|t4-fill",
+    "Daily Life & Personal Routines|t4-fill"
+   ]
+  },
+  {
+   "id": "a1-wh-questions-past-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T5 · Where did you go?",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/wh-questions-past/identify.html",
+   "antes": [
+    "Daily life and responsibilities|t4-id",
+    "Daily Life & Personal Routines|t4-id"
+   ]
+  },
+  {
+   "id": "a1-wh-questions-past-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T5 · Where did you go?",
+   "url": "https://jucumenglishcenter.github.io/A1/m4/practicas/wh-questions-past/transform.html",
+   "antes": [
+    "Daily life and responsibilities|t4-tr",
+    "Daily Life & Personal Routines|t4-tr"
+   ]
+  }
+ ]
+}

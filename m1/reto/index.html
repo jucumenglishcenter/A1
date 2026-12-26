@@ -90,72 +90,936 @@ textarea:focus{border-color:var(--lp);background:#FFFDF6}
    L = escucha · R = lectura (paráfrasis/verdadero) · E = encuentra el error · B = construye (con fichas trampa) · J = une las oraciones
    En J, "(a|b)" marca variantes aceptadas y "(a|)" algo opcional. Se ignoran mayúsculas, puntuación y contracciones. */
 const BANK = {
- 't1-tr': { n:'T1 · Imperatives',
-  L:[{say:'Don\'t use your phone in class. Turn it off and put it in your bag.',q:'What should students do with their phones?',o:['Turn them off and put them away','Use them in class','Give them to the teacher'],a:0,why:'«Turn it off and put it in your bag» = apágalo y guárdalo.'},
-     {say:'Go straight, then turn left at the bank. The pharmacy is on your right.',q:'Where do you turn left?',o:['At the bank','At the pharmacy','At the school'],a:0,why:'«turn left at the bank».'}],
-  R:[{txt:'Please don\'t walk on the grass. Use the path.',q:'Which sentence means the same?',o:['Walk on the path, not on the grass.','You can walk on the grass.','The path is closed.'],a:0,why:'«don\'t walk on the grass» = no pises el pasto.'},
-     {txt:'Wash your hands before you eat. Don\'t forget!',q:'Which sentence is TRUE?',o:['You should wash your hands first, then eat.','You wash your hands after eating.','It is not important to wash your hands.'],a:0,why:'«before you eat» = antes de comer.'}],
-  E:[{p:['Not','open','the window, please. It\'s cold.'],bad:0,fix:'Don\'t open the window, please. It\'s cold.',why:'Imperativo negativo: «Don\'t» + verbo.'},
-     {p:['Please','sit down','and open your books.'],bad:-1,fix:'',why:'Está bien: imperativos «sit down» y «open».'}],
-  B:[{cue:'No llegues tarde mañana.',t:['Don\'t','be','late','tomorrow.'],x:['Not','are'],ans:['Don\'t be late tomorrow.'],why:'Don\'t + be.'},
-     {cue:'Por favor, cierra la puerta.',t:['Please','close','the','door.'],x:['closes','to'],ans:['Please close the door.'],why:'Imperativo: verbo base sin sujeto.'}],
-  J:[{c:'Escribe una instrucción para tu amigo: que NO toque el perro.',s:['The dog is not friendly.'],use:'Don\'t',ans:['(Don\'t|Do not) touch the dog( please|).','Please (don\'t|do not) touch the dog.'],why:'Don\'t + verbo base.'},
-     {s:['You want to go to the park.','First you cross the street. Then you turn right.'],use:'and',ans:['Cross the street and (then |)turn right.'],why:'Instrucciones = imperativos unidos con «and».'}]},
- 't2-tr': { n:'T2 · Articles',
-  L:[{say:'I have an appointment with a doctor at the hospital near my house.',q:'Where is the appointment?',o:['At the hospital','At the school','At home'],a:0,why:'«at the hospital near my house» = un hospital en particular.'},
-     {say:'My cousin is an engineer and her husband is a nurse.',q:'What is the husband\'s job?',o:['Nurse','Engineer','Doctor'],a:0,why:'Profesiones: «an engineer», «a nurse».'}],
-  R:[{txt:'I bought a shirt and a jacket. The shirt was cheap, but the jacket was expensive.',q:'What was expensive?',o:['The jacket','The shirt','Both'],a:0,why:'«the jacket was expensive».'},
-     {txt:'The Amazon is the biggest river in Peru.',q:'Which sentence is TRUE?',o:['There is no river in Peru bigger than the Amazon.','The Amazon is a small river.','The Amazon is a city.'],a:0,why:'Ríos llevan «the»: the Amazon.'}],
-  E:[{p:['She works','as a architect','in Lima.'],bad:1,fix:'She works as an architect in Lima.',why:'Antes de sonido vocal → «an architect».'},
-     {p:['I play','the football','with my friends.'],bad:1,fix:'I play football with my friends.',why:'Con deportes no usamos «the».'}],
-  B:[{cue:'Esperé una hora en el banco.',t:['I','waited','an','hour','at','the','bank.'],x:['a','on'],ans:['I waited an hour at the bank.'],why:'hour suena con vocal → an hour; el banco en particular → the bank.'},
-     {cue:'La luna está muy brillante esta noche.',t:['The','moon','is','very','bright','tonight.'],x:['A','An'],ans:['The moon is very bright tonight.'],why:'Solo hay una luna → the.'}],
-  J:[{s:['I saw a dog in the street.','The dog was very small.'],use:'the',ans:['I saw a dog in the street (and |)the dog was very small.','The dog that I saw in the street was very small.','The dog I saw in the street was very small.'],why:'Primera vez «a dog», después «the dog».'},
-     {s:['My mother has a job.','She works at a university. She teaches.'],use:'a',ans:['My mother is a teacher at a university.','My mother is a university teacher.','My mother teaches at a university.'],why:'Profesión → a teacher.'}]},
- 't3-tr': { n:'T3 · There is/are + To be',
-  L:[{say:'There are two bedrooms in the apartment, but there isn\'t a garden.',q:'What doesn\'t the apartment have?',o:['A garden','Bedrooms','A kitchen'],a:0,why:'«there isn\'t a garden» = no hay jardín.'},
-     {say:'Is there a bus to the airport? Yes, there is. It\'s every thirty minutes.',q:'How often is the bus?',o:['Every thirty minutes','Every hour','Once a day'],a:0,why:'«every thirty minutes».'}],
-  R:[{txt:'My office is on the third floor. There are five desks and there is a small kitchen. My boss is very friendly.',q:'Which sentence is TRUE?',o:['There is a kitchen in the office.','The office is on the first floor.','There are fifteen desks.'],a:0,why:'«there is a small kitchen».'},
-     {txt:'There aren\'t any students in the classroom. They are in the yard.',q:'Which sentence means the same?',o:['The classroom is empty because the students are outside.','The students are in the classroom.','There is one student in the classroom.'],a:0,why:'«There aren\'t any students» = no hay alumnos.'}],
-  E:[{p:['There','is','many people at the market today.'],bad:1,fix:'There are many people at the market today.',why:'«many people» es plural → there are.'},
-     {p:['The rooms','are','clean, and there is a TV.'],bad:-1,fix:'',why:'Está bien.'}],
-  B:[{cue:'¿Hay un cajero automático cerca?',t:['Is','there','an','ATM','near','here?'],x:['Are','it'],ans:['Is there an ATM near here?'],why:'Is there + an + singular.'},
-     {cue:'Las tiendas están cerradas hoy.',t:['The','shops','are','closed','today.'],x:['is','there'],ans:['The shops are closed today.'],why:'shops (plural) → are.'}],
-  J:[{s:['My town has a big plaza.','The plaza is very beautiful.'],use:'there is … it is',ans:['There is a big plaza in my town and it is very beautiful.','In my town there is a big plaza and it is very beautiful.','There is a big plaza in my town it is very beautiful.'],why:'«there is» presenta; «it is» describe.'},
-     {s:['The hotel has three restaurants.','They are expensive.'],use:'there are',ans:['There are three restaurants in the hotel and they are expensive.','There are three (expensive |)restaurants in the hotel( and they are expensive|).','In the hotel there are three restaurants and they are expensive.'],why:'plural → there are … they are.'}]},
- 't4-tr': { n:'T4 · Wh-questions in the past',
-  L:[{say:'Where did you go on vacation? We went to Arequipa and stayed for a week.',q:'How long did they stay?',o:['A week','A month','Two days'],a:0,why:'«stayed for a week».'},
-     {say:'What did you buy at the market? I bought some fruit and a new bag.',q:'What did the speaker buy?',o:['Fruit and a bag','Shoes','Nothing'],a:0,why:'«I bought some fruit and a new bag».'}],
-  R:[{txt:'— Why did you call the doctor? — Because my son had a fever.',q:'Which sentence is TRUE?',o:['The son was sick.','The speaker was sick.','The doctor called the speaker.'],a:0,why:'«my son had a fever» = tenía fiebre.'},
-     {txt:'— When did the meeting start? — It started at nine, but I arrived at ten.',q:'Which sentence means the same?',o:['The speaker arrived one hour late.','The meeting started at ten.','The speaker arrived early.'],a:0,why:'Empezó a las 9 y llegó a las 10.'}],
-  E:[{p:['What','did you','ate for dinner?'],bad:2,fix:'What did you eat for dinner?',why:'Después de did, el verbo va en forma base: «eat».'},
-     {p:['Where','you went','last weekend?'],bad:1,fix:'Where did you go last weekend?',why:'Pregunta en pasado: Where + did + you + go.'}],
-  B:[{cue:'¿A quién viste en la fiesta?',t:['Who','did','you','see','at','the','party?'],x:['saw','do'],ans:['Who did you see at the party?'],why:'did + verbo base (see).'},
-     {cue:'¿Cuándo llegó tu hermana?',t:['When','did','your','sister','arrive?'],x:['arrived','does'],ans:['When did your sister arrive?'],why:'When + did + sujeto + verbo base.'}],
-  J:[{c:'Escribe la pregunta para esta respuesta (usa What time).',s:['— …?','— I got up at six thirty.'],use:'What time …?',ans:['What time did you get up?'],why:'What time + did + you + get up.'},
-     {c:'Escribe la pregunta para esta respuesta (usa Where).',s:['— …?','— They had lunch at a small restaurant.'],use:'Where …?',ans:['Where did they have lunch?'],why:'Where + did + they + have.'}]},
- 't5-tr': { n:'T5 · Past Continuous + Past Simple vs Continuous',
-  L:[{say:'I was cooking dinner when the lights went out.',q:'What happened while the speaker was cooking?',o:['The lights went out.','The phone rang.','The food burned.'],a:0,why:'Acción larga «was cooking» interrumpida por «went out».'},
-     {say:'At eight o\'clock yesterday, my kids were doing their homework and I was washing the dishes.',q:'What were the kids doing at eight?',o:['Homework','The dishes','Watching TV'],a:0,why:'«were doing their homework».'}],
-  R:[{txt:'While Rosa was walking to work, she saw an old friend. They talked for ten minutes.',q:'Which sentence is TRUE?',o:['Rosa met her friend on the way to work.','Rosa was at work when she saw her friend.','Rosa didn\'t talk to her friend.'],a:0,why:'«While Rosa was walking to work, she saw…».'},
-     {txt:'It was raining when we left the house, so we took an umbrella.',q:'Which sentence means the same?',o:['The rain started before they left.','It started to rain after they arrived.','They didn\'t need an umbrella.'],a:0,why:'Ya estaba lloviendo (was raining) cuando salieron.'}],
-  E:[{p:['When the teacher came in,','the students was talking','loudly.'],bad:1,fix:'When the teacher came in, the students were talking loudly.',why:'students (plural) → were talking.'},
-     {p:['I','was reading','when my phone rang.'],bad:-1,fix:'',why:'Está bien: acción larga + interrupción.'}],
-  B:[{cue:'Ella estaba durmiendo cuando llamé.',t:['She','was','sleeping','when','I','called.'],x:['were','calling'],ans:['She was sleeping when I called.'],why:'was + -ing (larga) / called (corta).'},
-     {cue:'¿Qué estabas haciendo a las nueve?',t:['What','were','you','doing','at','nine?'],x:['did','was'],ans:['What were you doing at nine?'],why:'you → were + -ing.'}],
-  J:[{s:['I was driving to work.','I saw an accident.'],use:'when',ans:['I was driving to work when I saw an accident.','When I was driving to work I saw an accident.'],why:'Acción larga (was driving) + corta (saw).'},
-     {s:['My father was watching TV.','My mother came home.'],use:'while',ans:['My mother came home while my father was watching TV.','While my father was watching TV my mother came home.'],why:'«while» + acción larga.'}]},
- 't6-tr': { n:'T6 · Modals + Will / Probably / Might',
-  L:[{say:'Take an umbrella. It might rain this afternoon.',q:'Is it going to rain?',o:['Maybe','Definitely','No'],a:0,why:'«might» = puede que (no es seguro).'},
-     {say:'Don\'t worry, I will call you when I arrive. I\'ll probably be there at six.',q:'When will the speaker probably arrive?',o:['At six','At seven','Tomorrow'],a:0,why:'«probably be there at six».'}],
-  R:[{txt:'You must wear a helmet on a motorcycle. You should also wear gloves.',q:'Which sentence is TRUE?',o:['A helmet is necessary; gloves are a good idea.','Gloves are necessary; a helmet is a good idea.','You can\'t wear gloves.'],a:0,why:'must = obligación; should = consejo.'},
-     {txt:'Prices will probably go up next year.',q:'Which sentence means the same?',o:['Prices are likely to be higher next year.','Prices will go down next year.','Prices never change.'],a:0,why:'«will probably» = es probable.'}],
-  E:[{p:['You','should to','drink more water.'],bad:1,fix:'You should drink more water.',why:'Después de should, el verbo va sin «to».'},
-     {p:['I','might go','to the party, but I\'m not sure.'],bad:-1,fix:'',why:'Está bien: might + verbo base.'}],
-  B:[{cue:'Probablemente lloverá mañana.',t:['It','will','probably','rain','tomorrow.'],x:['rains','might to'],ans:['It will probably rain tomorrow.'],why:'will + probably + verbo base.'},
-     {cue:'No debes fumar aquí.',t:['You','mustn\'t','smoke','here.'],x:['to','smoking'],ans:['You mustn\'t smoke here.'],why:'mustn\'t + verbo base.'}],
-  J:[{s:['I am not sure.','Maybe I go to the beach on Sunday.'],use:'might',ans:['I might go to the beach on Sunday.','On Sunday I might go to the beach.'],why:'Posibilidad → might + verbo base.'},
-     {s:['You are very tired.','My advice: go to bed early.'],use:'should',ans:['You should go to bed early.','You are very tired (so |)you should go to bed early.'],why:'Consejo → should + verbo base.'}]},
+ "a1-adverbs-of-frequency-tr": {
+  "n": "T1 · Adverbs of frequency",
+  "L": [
+   {
+    "say": "I usually pay with cash, but I sometimes use my card at the supermarket.",
+    "q": "How does the speaker usually pay?",
+    "o": [
+     "With cash",
+     "With a card",
+     "By phone"
+    ],
+    "a": 0,
+    "why": "«usually» = normalmente."
+   },
+   {
+    "say": "My brother never buys clothes online. He always goes to the store.",
+    "q": "Where does the brother buy clothes?",
+    "o": [
+     "In the store",
+     "Online",
+     "At the market"
+    ],
+    "a": 0,
+    "why": "«never online … always goes to the store»."
+   },
+   {
+    "say": "I go to the market every Saturday with my mother.",
+    "q": "Who goes with the speaker?",
+    "o": [
+     "The mother",
+     "The father",
+     "Nobody"
+    ],
+    "a": 0,
+    "why": "«with my mother»."
+   },
+   {
+    "say": "She speaks English very well, and she works hard every day.",
+    "q": "How does she speak English?",
+    "o": [
+     "Very well",
+     "Badly",
+     "A little"
+    ],
+    "a": 0,
+    "why": "«speaks English very well»."
+   }
+  ],
+  "R": [
+   {
+    "txt": "Marta hardly ever eats out. She almost always cooks at home.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "Marta rarely goes to restaurants.",
+     "Marta eats out every day.",
+     "Marta never cooks."
+    ],
+    "a": 0,
+    "why": "«hardly ever» = casi nunca."
+   },
+   {
+    "txt": "The bank is often busy on Mondays.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Many Mondays there are a lot of people at the bank.",
+     "The bank is closed on Mondays.",
+     "The bank is never busy."
+    ],
+    "a": 0,
+    "why": "«often» = a menudo."
+   },
+   {
+    "txt": "Paul usually buys fruit at the market on Sundays.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "Paul normally buys fruit on Sundays.",
+     "Paul never buys fruit.",
+     "Paul buys fruit at the supermarket."
+    ],
+    "a": 0,
+    "why": "«usually … on Sundays»."
+   },
+   {
+    "txt": "We met our neighbors at the bank yesterday.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Yesterday, at the bank, we saw our neighbors.",
+     "Our neighbors work at the bank.",
+     "We will meet our neighbors tomorrow."
+    ],
+    "a": 0,
+    "why": "Lugar + tiempo al final."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "She",
+     "is always",
+     "late for work."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: con «be», el adverbio va después: «is always»."
+   },
+   {
+    "p": [
+     "We",
+     "go never",
+     "to that store."
+    ],
+    "bad": 1,
+    "fix": "We never go to that store.",
+    "why": "El adverbio va antes del verbo principal: «never go»."
+   },
+   {
+    "p": [
+     "I like",
+     "very much",
+     "pizza."
+    ],
+    "bad": 1,
+    "fix": "I like pizza very much.",
+    "why": "«very much» va al final, después del objeto: like pizza very much."
+   },
+   {
+    "p": [
+     "She",
+     "drinks coffee",
+     "every morning."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: verbo + objeto + tiempo."
+   }
+  ],
+  "B": [
+   {
+    "cue": "Normalmente compro pan por la mañana.",
+    "t": [
+     "I",
+     "usually",
+     "buy",
+     "bread",
+     "in",
+     "the",
+     "morning."
+    ],
+    "x": [
+     "buys",
+     "bread usually"
+    ],
+    "ans": [
+     "I usually buy bread in the morning."
+    ],
+    "why": "adverbio antes del verbo."
+   },
+   {
+    "cue": "Él siempre está ocupado.",
+    "t": [
+     "He",
+     "is",
+     "always",
+     "busy."
+    ],
+    "x": [
+     "are",
+     "never"
+    ],
+    "ans": [
+     "He is always busy."
+    ],
+    "why": "is + always."
+   },
+   {
+    "cue": "Él habla inglés muy bien.",
+    "t": [
+     "He",
+     "speaks",
+     "English",
+     "very",
+     "well."
+    ],
+    "x": [
+     "good",
+     "much"
+    ],
+    "ans": [
+     "He speaks English very well."
+    ],
+    "why": "verbo + objeto + cómo."
+   },
+   {
+    "cue": "Vemos a nuestros amigos en el parque los domingos.",
+    "t": [
+     "We",
+     "see",
+     "our",
+     "friends",
+     "at",
+     "the",
+     "park",
+     "on",
+     "Sundays."
+    ],
+    "x": [
+     "sees",
+     "Sundays on"
+    ],
+    "ans": [
+     "We see our friends at the park on Sundays."
+    ],
+    "why": "verbo + objeto + lugar + tiempo."
+   }
+  ],
+  "J": [
+   {
+    "s": [
+     "My mother goes to the market.",
+     "She goes every Saturday, without exception."
+    ],
+    "use": "always",
+    "ans": [
+     "My mother always goes to the market( on Saturdays| on Saturday| every Saturday|)."
+    ],
+    "why": "always + verbo."
+   },
+   {
+    "s": [
+     "I check my bank account.",
+     "I do it once a month — not very often."
+    ],
+    "use": "rarely / sometimes",
+    "ans": [
+     "I (rarely|sometimes|seldom|hardly ever) check my bank account."
+    ],
+    "why": "Poca frecuencia → rarely / sometimes antes del verbo."
+   },
+   {
+    "c": "Ordena todo en UNA oración: quién + qué + dónde + cuándo.",
+    "s": [
+     "my father — reads the newspaper — in the kitchen — every morning"
+    ],
+    "use": "orden correcto",
+    "ans": [
+     "My father reads the newspaper in the kitchen every morning.",
+     "Every morning my father reads the newspaper in the kitchen."
+    ],
+    "why": "sujeto + verbo + objeto + lugar + tiempo."
+   },
+   {
+    "c": "Ordena todo en UNA oración.",
+    "s": [
+     "I — bought — a new phone — at the mall — last week"
+    ],
+    "use": "orden correcto",
+    "ans": [
+     "I bought a new phone at the mall last week.",
+     "Last week I bought a new phone at the mall."
+    ],
+    "why": "sujeto + verbo + objeto + lugar + tiempo."
+   }
+  ]
+ },
+ "a1-negatives-and-questions-tr": {
+  "n": "T2 · Negatives and questions",
+  "L": [
+   {
+    "say": "This store doesn't accept cards. It only takes cash.",
+    "q": "How can you pay in this store?",
+    "o": [
+     "Cash only",
+     "Card only",
+     "Cash or card"
+    ],
+    "a": 0,
+    "why": "«doesn't accept cards»."
+   },
+   {
+    "say": "My neighbor doesn't have a car, so he takes the bus to work.",
+    "q": "How does the neighbor go to work?",
+    "o": [
+     "By bus",
+     "By car",
+     "On foot"
+    ],
+    "a": 0,
+    "why": "«doesn't have a car … takes the bus»."
+   },
+   {
+    "say": "How much does this jacket cost? It costs eighty soles.",
+    "q": "How much is the jacket?",
+    "o": [
+     "Eighty soles",
+     "Eighteen soles",
+     "Eight soles"
+    ],
+    "a": 0,
+    "why": "«eighty» = 80."
+   },
+   {
+    "say": "Do you deliver to Tingo María? Yes, we do. It takes two days.",
+    "q": "How long does delivery take?",
+    "o": [
+     "Two days",
+     "Two weeks",
+     "One day"
+    ],
+    "a": 0,
+    "why": "«It takes two days»."
+   }
+  ],
+  "R": [
+   {
+    "txt": "The pharmacy doesn't open on Sundays, and it doesn't deliver at night.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "You can't buy at the pharmacy on Sunday.",
+     "The pharmacy opens every day.",
+     "The pharmacy delivers at night."
+    ],
+    "a": 0,
+    "why": "«doesn't open on Sundays»."
+   },
+   {
+    "txt": "Mr. Rojas doesn't charge for delivery.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Delivery is free with Mr. Rojas.",
+     "Delivery is expensive.",
+     "Mr. Rojas doesn't deliver."
+    ],
+    "a": 0,
+    "why": "«doesn't charge» = no cobra."
+   },
+   {
+    "txt": "— What time does the market close? — It closes at six, but on Sundays it closes at two.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "On Sundays the market closes early.",
+     "The market closes at two every day.",
+     "The market is closed on Sundays."
+    ],
+    "a": 0,
+    "why": "Domingo cierra a las 2."
+   },
+   {
+    "txt": "— Does your brother work at the bank? — No, he doesn't. He works at a hotel.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "The brother's job is at a hotel.",
+     "The brother works at the bank.",
+     "The brother doesn't work."
+    ],
+    "a": 0,
+    "why": "«He works at a hotel»."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "The bus",
+     "don't stop",
+     "here."
+    ],
+    "bad": 1,
+    "fix": "The bus doesn't stop here.",
+    "why": "the bus = it → doesn't."
+   },
+   {
+    "p": [
+     "She",
+     "doesn't needs",
+     "a new phone."
+    ],
+    "bad": 1,
+    "fix": "She doesn't need a new phone.",
+    "why": "Después de doesn't: verbo base (need)."
+   },
+   {
+    "p": [
+     "Where",
+     "does she",
+     "buys her clothes?"
+    ],
+    "bad": 2,
+    "fix": "Where does she buy her clothes?",
+    "why": "Después de does: verbo base."
+   },
+   {
+    "p": [
+     "Do",
+     "your parents",
+     "live near here?"
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: they → Do."
+   }
+  ],
+  "B": [
+   {
+    "cue": "Él no trabaja los fines de semana.",
+    "t": [
+     "He",
+     "doesn't",
+     "work",
+     "on",
+     "weekends."
+    ],
+    "x": [
+     "don't",
+     "works"
+    ],
+    "ans": [
+     "He doesn't work on weekends."
+    ],
+    "why": "doesn't + verbo base."
+   },
+   {
+    "cue": "Esta tienda no vende pan.",
+    "t": [
+     "This",
+     "store",
+     "doesn't",
+     "sell",
+     "bread."
+    ],
+    "x": [
+     "don't",
+     "sells"
+    ],
+    "ans": [
+     "This store doesn't sell bread."
+    ],
+    "why": "it → doesn't sell."
+   },
+   {
+    "cue": "¿Cuánto cuesta esto?",
+    "t": [
+     "How",
+     "much",
+     "does",
+     "this",
+     "cost?"
+    ],
+    "x": [
+     "many",
+     "costs"
+    ],
+    "ans": [
+     "How much does this cost?"
+    ],
+    "why": "How much + does + cost."
+   },
+   {
+    "cue": "¿Aceptan tarjetas?",
+    "t": [
+     "Do",
+     "you",
+     "accept",
+     "cards?"
+    ],
+    "x": [
+     "Does",
+     "accepts"
+    ],
+    "ans": [
+     "Do you accept cards?"
+    ],
+    "why": "Do + you + verbo base."
+   }
+  ],
+  "J": [
+   {
+    "c": "Escribe la oración en NEGATIVO.",
+    "s": [
+     "My sister likes shopping."
+    ],
+    "use": "doesn't",
+    "ans": [
+     "My sister (doesn't|does not) like shopping."
+    ],
+    "why": "doesn't + like."
+   },
+   {
+    "c": "Escribe la oración en NEGATIVO.",
+    "s": [
+     "The restaurant has a menu in English."
+    ],
+    "use": "doesn't",
+    "ans": [
+     "The restaurant (doesn't|does not) have a menu in English."
+    ],
+    "why": "has → doesn't have."
+   },
+   {
+    "c": "Escribe la pregunta para esta respuesta (usa What time).",
+    "s": [
+     "— …?",
+     "— The bank opens at nine."
+    ],
+    "use": "What time …?",
+    "ans": [
+     "What time does the bank open?"
+    ],
+    "why": "What time + does + it + open."
+   },
+   {
+    "c": "Convierte la oración en pregunta.",
+    "s": [
+     "She pays by card."
+    ],
+    "use": "Does …?",
+    "ans": [
+     "Does she pay by card?"
+    ],
+    "why": "Does + she + pay."
+   }
+  ]
+ },
+ "a1-routine-or-now-tr": {
+  "n": "T3 · Routine or now?",
+  "L": [
+   {
+    "say": "Sorry, I can't talk now. I'm waiting in line at the bank.",
+    "q": "Where is the speaker?",
+    "o": [
+     "At the bank",
+     "At home",
+     "At the supermarket"
+    ],
+    "a": 0,
+    "why": "«I'm waiting in line at the bank»."
+   },
+   {
+    "say": "The store is having a sale this week, so a lot of people are buying shoes.",
+    "q": "Why are people buying shoes?",
+    "o": [
+     "There is a sale.",
+     "It's Christmas.",
+     "The shoes are new."
+    ],
+    "a": 0,
+    "why": "«The store is having a sale»."
+   }
+  ],
+  "R": [
+   {
+    "txt": "Right now, Julio is working at the shop and his wife is looking after the baby.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "Julio's wife is with the baby now.",
+     "Julio is with the baby now.",
+     "Julio is sleeping."
+    ],
+    "a": 0,
+    "why": "«his wife is looking after the baby»."
+   },
+   {
+    "txt": "Prices are going up this month.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Things are becoming more expensive this month.",
+     "Things are cheaper this month.",
+     "Prices are the same."
+    ],
+    "a": 0,
+    "why": "«going up» = subiendo."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "Listen!",
+     "The baby",
+     "cries."
+    ],
+    "bad": 2,
+    "fix": "Listen! The baby is crying.",
+    "why": "Algo que pasa ahora → is crying."
+   },
+   {
+    "p": [
+     "They",
+     "are saving",
+     "money for a new car."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: acción en progreso."
+   }
+  ],
+  "B": [
+   {
+    "cue": "¿Qué estás comprando?",
+    "t": [
+     "What",
+     "are",
+     "you",
+     "buying?"
+    ],
+    "x": [
+     "do",
+     "buy"
+    ],
+    "ans": [
+     "What are you buying?"
+    ],
+    "why": "are + you + -ing."
+   },
+   {
+    "cue": "Ella no está trabajando hoy.",
+    "t": [
+     "She",
+     "isn't",
+     "working",
+     "today."
+    ],
+    "x": [
+     "doesn't",
+     "work"
+    ],
+    "ans": [
+     "She isn't working today."
+    ],
+    "why": "isn't + -ing."
+   }
+  ],
+  "J": [
+   {
+    "s": [
+     "Look at Ana.",
+     "She pays for her groceries right now."
+    ],
+    "use": "is paying",
+    "ans": [
+     "(Look at Ana |)(she is|Ana is) paying for her groceries( right now|)."
+    ],
+    "why": "Ahora → is + -ing."
+   },
+   {
+    "c": "Convierte la oración en pregunta.",
+    "s": [
+     "They are opening a new store."
+    ],
+    "use": "Are …?",
+    "ans": [
+     "Are they opening a new store?"
+    ],
+    "why": "Are + they + -ing."
+   }
+  ]
+ },
+ "a1-have-to-tr": {
+  "n": "T4 · Have to, don’t have to",
+  "L": [
+   {
+    "say": "You have to show your ID to get on the plane.",
+    "q": "Is showing your ID necessary?",
+    "o": [
+     "Yes, it's necessary.",
+     "No, it's optional.",
+     "Only for children."
+    ],
+    "a": 0,
+    "why": "«have to» = obligación."
+   },
+   {
+    "say": "You should leave early. The traffic is bad on Fridays.",
+    "q": "What is the speaker giving?",
+    "o": [
+     "Advice",
+     "An order from the police",
+     "A rule"
+    ],
+    "a": 0,
+    "why": "«should» = consejo."
+   }
+  ],
+  "R": [
+   {
+    "txt": "Drivers have to stop at red lights. They should also be careful with people on bikes.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "Stopping at red lights is obligatory.",
+     "Drivers don't have to stop.",
+     "Bikes have to stop for cars."
+    ],
+    "a": 0,
+    "why": "«have to stop» = obligación."
+   },
+   {
+    "txt": "You don't have to buy a ticket for children under five.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Small children travel free.",
+     "Children must buy a ticket.",
+     "Children can't travel."
+    ],
+    "a": 0,
+    "why": "«don't have to» = no es necesario."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "She",
+     "has to",
+     "to wear a uniform at work."
+    ],
+    "bad": 2,
+    "fix": "She has to wear a uniform at work.",
+    "why": "has to + verbo base (sin otro «to»)."
+   },
+   {
+    "p": [
+     "You",
+     "shouldn't drive",
+     "when you are tired."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien."
+   }
+  ],
+  "B": [
+   {
+    "cue": "Tengo que cambiar de bus en el terminal.",
+    "t": [
+     "I",
+     "have",
+     "to",
+     "change",
+     "buses",
+     "at",
+     "the",
+     "terminal."
+    ],
+    "x": [
+     "should",
+     "changing"
+    ],
+    "ans": [
+     "I have to change buses at the terminal."
+    ],
+    "why": "have to + verbo base."
+   },
+   {
+    "cue": "Deberías revisar las llantas.",
+    "t": [
+     "You",
+     "should",
+     "check",
+     "the",
+     "tires."
+    ],
+    "x": [
+     "to",
+     "checks"
+    ],
+    "ans": [
+     "You should check the tires."
+    ],
+    "why": "should + verbo base."
+   }
+  ],
+  "J": [
+   {
+    "c": "Escribe un CONSEJO para tu amigo.",
+    "s": [
+     "Your friend is lost in a new city."
+    ],
+    "use": "should",
+    "ans": [
+     "You should (ask someone for directions|ask for directions|use a map|call someone|take a taxi|use your phone)."
+    ],
+    "why": "should + verbo base."
+   },
+   {
+    "c": "Escribe la REGLA con «have to».",
+    "s": [
+     "Rule: all passengers wear a seat belt."
+    ],
+    "use": "have to",
+    "ans": [
+     "(All |)passengers have to wear a seat belt."
+    ],
+    "why": "Regla → have to."
+   }
+  ]
+ },
+ "a1-should-tr": {
+  "n": "T5 · Should, shouldn’t",
+  "L": [
+   {
+    "say": "You have to show your ID to get on the plane.",
+    "q": "Is showing your ID necessary?",
+    "o": [
+     "Yes, it's necessary.",
+     "No, it's optional.",
+     "Only for children."
+    ],
+    "a": 0,
+    "why": "«have to» = obligación."
+   },
+   {
+    "say": "You should leave early. The traffic is bad on Fridays.",
+    "q": "What is the speaker giving?",
+    "o": [
+     "Advice",
+     "An order from the police",
+     "A rule"
+    ],
+    "a": 0,
+    "why": "«should» = consejo."
+   }
+  ],
+  "R": [
+   {
+    "txt": "Drivers have to stop at red lights. They should also be careful with people on bikes.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "Stopping at red lights is obligatory.",
+     "Drivers don't have to stop.",
+     "Bikes have to stop for cars."
+    ],
+    "a": 0,
+    "why": "«have to stop» = obligación."
+   },
+   {
+    "txt": "You don't have to buy a ticket for children under five.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Small children travel free.",
+     "Children must buy a ticket.",
+     "Children can't travel."
+    ],
+    "a": 0,
+    "why": "«don't have to» = no es necesario."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "She",
+     "has to",
+     "to wear a uniform at work."
+    ],
+    "bad": 2,
+    "fix": "She has to wear a uniform at work.",
+    "why": "has to + verbo base (sin otro «to»)."
+   },
+   {
+    "p": [
+     "You",
+     "shouldn't drive",
+     "when you are tired."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien."
+   }
+  ],
+  "B": [
+   {
+    "cue": "Tengo que cambiar de bus en el terminal.",
+    "t": [
+     "I",
+     "have",
+     "to",
+     "change",
+     "buses",
+     "at",
+     "the",
+     "terminal."
+    ],
+    "x": [
+     "should",
+     "changing"
+    ],
+    "ans": [
+     "I have to change buses at the terminal."
+    ],
+    "why": "have to + verbo base."
+   },
+   {
+    "cue": "Deberías revisar las llantas.",
+    "t": [
+     "You",
+     "should",
+     "check",
+     "the",
+     "tires."
+    ],
+    "x": [
+     "to",
+     "checks"
+    ],
+    "ans": [
+     "You should check the tires."
+    ],
+    "why": "should + verbo base."
+   }
+  ],
+  "J": [
+   {
+    "c": "Escribe un CONSEJO para tu amigo.",
+    "s": [
+     "Your friend is lost in a new city."
+    ],
+    "use": "should",
+    "ans": [
+     "You should (ask someone for directions|ask for directions|use a map|call someone|take a taxi|use your phone)."
+    ],
+    "why": "should + verbo base."
+   },
+   {
+    "c": "Escribe la REGLA con «have to».",
+    "s": [
+     "Rule: all passengers wear a seat belt."
+    ],
+    "use": "have to",
+    "ans": [
+     "(All |)passengers have to wear a seat belt."
+    ],
+    "why": "Regla → have to."
+   }
+  ]
+ }
 };
 const FMT = {
   L:{i:'🎧',n:'Escucha',c:'Escucha y elige la respuesta correcta.',e:'Listen and choose the correct answer.'},

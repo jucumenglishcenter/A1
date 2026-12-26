@@ -1,0 +1,165 @@
+{
+ "module": "Plans and invitations",
+ "emoji": "📅",
+ "level": "a1",
+ "topics": [
+  "Going to: plans",
+  "Will: offers and promises",
+  "Want to, need to, would like to",
+  "I’m meeting Joe on Friday",
+  "Let’s…! Would you like to…?"
+ ],
+ "activities": [
+  {
+   "id": "a1-going-to-sum",
+   "type": "summary",
+   "name": "Resumen · Going to: plans",
+   "group": "T1 · Going to: plans",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/going-to.html",
+   "antes": [
+    "Places|sum-going-to",
+    "Transportation & Directions|sum-going-to"
+   ]
+  },
+  {
+   "id": "a1-going-to-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T1 · Going to: plans",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/going-to/fill.html",
+   "antes": [
+    "Places|g3-fill",
+    "Transportation & Directions|g3-fill"
+   ]
+  },
+  {
+   "id": "a1-going-to-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T1 · Going to: plans",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/going-to/identify.html",
+   "antes": [
+    "Places|g3-id",
+    "Transportation & Directions|g3-id"
+   ]
+  },
+  {
+   "id": "a1-going-to-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T1 · Going to: plans",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/going-to/transform.html",
+   "antes": [
+    "Places|g3-tr",
+    "Transportation & Directions|g3-tr"
+   ]
+  },
+  {
+   "id": "a1-will-sum",
+   "type": "summary",
+   "name": "Resumen · Will: offers and promises",
+   "group": "T2 · Will: offers and promises",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/will.html",
+   "antes": [
+    "Places|sum-will",
+    "Transportation & Directions|sum-will"
+   ]
+  },
+  {
+   "id": "a1-will-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T2 · Will: offers and promises",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/will/fill.html",
+   "antes": [
+    "Places|g3-fill",
+    "Transportation & Directions|g3-fill"
+   ]
+  },
+  {
+   "id": "a1-will-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T2 · Will: offers and promises",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/will/identify.html",
+   "antes": [
+    "Places|g3-id",
+    "Transportation & Directions|g3-id"
+   ]
+  },
+  {
+   "id": "a1-will-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T2 · Will: offers and promises",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/will/transform.html",
+   "antes": [
+    "Places|g3-tr",
+    "Transportation & Directions|g3-tr"
+   ]
+  },
+  {
+   "id": "a1-want-need-would-like-to-sum",
+   "type": "summary",
+   "name": "Resumen · Want to, need to, would like to",
+   "group": "T3 · Want to, need to, would like to",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/want-need-would-like-to.html"
+  },
+  {
+   "id": "a1-want-need-would-like-to-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T3 · Want to, need to, would like to",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/want-need-would-like-to/fill.html"
+  },
+  {
+   "id": "a1-want-need-would-like-to-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T3 · Want to, need to, would like to",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/want-need-would-like-to/identify.html"
+  },
+  {
+   "id": "a1-want-need-would-like-to-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T3 · Want to, need to, would like to",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/want-need-would-like-to/transform.html"
+  },
+  {
+   "id": "a1-present-continuous-future-sum",
+   "type": "summary",
+   "name": "Resumen · I’m meeting Joe on Friday",
+   "group": "T4 · I’m meeting Joe on Friday",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/present-continuous-future.html"
+  },
+  {
+   "id": "a1-present-continuous-future-fill",
+   "type": "grammar",
+   "name": "Fill in",
+   "group": "T4 · I’m meeting Joe on Friday",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/present-continuous-future/fill.html"
+  },
+  {
+   "id": "a1-present-continuous-future-id",
+   "type": "grammar",
+   "name": "Identification",
+   "group": "T4 · I’m meeting Joe on Friday",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/present-continuous-future/identify.html"
+  },
+  {
+   "id": "a1-present-continuous-future-tr",
+   "type": "grammar",
+   "name": "Transform",
+   "group": "T4 · I’m meeting Joe on Friday",
+   "url": "https://jucumenglishcenter.github.io/A1/m5/practicas/present-continuous-future/transform.html"
+  },
+  {
+   "id": "a1-invitations-sum",
+   "type": "summary",
+   "name": "Resumen · Let’s…! Would you like to…?",
+   "group": "★ Let’s…! Would you like to…?",
+   "url": "https://jucumenglishcenter.github.io/A1/resumenes/invitations.html"
+  }
+ ]
+}

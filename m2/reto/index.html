@@ -2,9 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reto del tema · A1 · Módulo 2 · JUCUM English Center</title>
+<title>Reto del tema · A1 · Módulo 1 · JUCUM English Center</title>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<!-- 🌳 RETO-DEL-TEMA (16-dic-2026 · A1 · Módulo 2) · Riego de «Mi bosque»: 5 preguntas tipo examen de UN tema (escucha, lectura con
+<!-- 🌳 RETO-DEL-TEMA (16-dic-2026 · A1 · Módulo 1) · Riego de «Mi bosque»: 5 preguntas tipo examen de UN tema (escucha, lectura con
      paráfrasis, encontrar el error, construir con fichas trampa, unir oraciones escribiendo). Florece con 4/5 (80 %).
      Uso: index.html?t=<id del Transform> (ver las claves del BANCO). La plataforma añade jucum_uid/jucum_mod/jucum_act=riego-<id>. -->
 <style>
@@ -80,7 +80,7 @@ textarea:focus{border-color:var(--lp);background:#FFFDF6}
 <body data-level="a1">
 <div class="mat">
   <div class="mhead"><button class="mback" type="button" aria-label="Volver" onclick="volver()">←</button>
-    <div class="mh-info"><b id="hT">🎯 Reto del tema</b><span id="hS">A1 · Módulo 2 · Riego de Mi bosque</span></div>
+    <div class="mh-info"><b id="hT">🎯 Reto del tema</b><span id="hS">A1 · Módulo 1 · Riego de Mi bosque</span></div>
     <div class="mh-count" id="hC">0/5</div></div>
   <div class="pbar"><div class="pfill" id="pf"></div></div>
   <div class="mbody" id="app"></div>
@@ -90,94 +90,412 @@ textarea:focus{border-color:var(--lp);background:#FFFDF6}
    L = escucha · R = lectura (paráfrasis/verdadero) · E = encuentra el error · B = construye (con fichas trampa) · J = une las oraciones
    En J, "(a|b)" marca variantes aceptadas y "(a|)" algo opcional. Se ignoran mayúsculas, puntuación y contracciones. */
 const BANK = {
- 't1-tr': { n:'T1 · Adverbs of Frequency',
-  L:[{say:'I usually pay with cash, but I sometimes use my card at the supermarket.',q:'How does the speaker usually pay?',o:['With cash','With a card','By phone'],a:0,why:'«usually» = normalmente.'},
-     {say:'My brother never buys clothes online. He always goes to the store.',q:'Where does the brother buy clothes?',o:['In the store','Online','At the market'],a:0,why:'«never online … always goes to the store».'}],
-  R:[{txt:'Marta hardly ever eats out. She almost always cooks at home.',q:'Which sentence is TRUE?',o:['Marta rarely goes to restaurants.','Marta eats out every day.','Marta never cooks.'],a:0,why:'«hardly ever» = casi nunca.'},
-     {txt:'The bank is often busy on Mondays.',q:'Which sentence means the same?',o:['Many Mondays there are a lot of people at the bank.','The bank is closed on Mondays.','The bank is never busy.'],a:0,why:'«often» = a menudo.'}],
-  E:[{p:['She','is always','late for work.'],bad:-1,fix:'',why:'Está bien: con «be», el adverbio va después: «is always».'},
-     {p:['We','go never','to that store.'],bad:1,fix:'We never go to that store.',why:'El adverbio va antes del verbo principal: «never go».'}],
-  B:[{cue:'Normalmente compro pan por la mañana.',t:['I','usually','buy','bread','in','the','morning.'],x:['buys','bread usually'],ans:['I usually buy bread in the morning.'],why:'adverbio antes del verbo.'},
-     {cue:'Él siempre está ocupado.',t:['He','is','always','busy.'],x:['are','never'],ans:['He is always busy.'],why:'is + always.'}],
-  J:[{s:['My mother goes to the market.','She goes every Saturday, without exception.'],use:'always',ans:['My mother always goes to the market( on Saturdays| on Saturday| every Saturday|).'],why:'always + verbo.'},
-     {s:['I check my bank account.','I do it once a month — not very often.'],use:'rarely / sometimes',ans:['I (rarely|sometimes|seldom|hardly ever) check my bank account.'],why:'Poca frecuencia → rarely / sometimes antes del verbo.'}]},
- 't2-tr': { n:'T2 · Prepositions of Time (at/in/on)',
-  L:[{say:'The sale starts on Friday at nine in the morning.',q:'When does the sale start?',o:['Friday at nine','Saturday at nine','Friday at night'],a:0,why:'on Friday / at nine / in the morning.'},
-     {say:'The store is closed at lunchtime, but it opens again at three.',q:'When does the store open again?',o:['At three','At one','At lunchtime'],a:0,why:'«opens again at three».'}],
-  R:[{txt:'Our new shop opened in 2019. We have a big party on its birthday, on May 5th.',q:'Which sentence is TRUE?',o:['The party is in May.','The shop opened in 2015.','The party is in December.'],a:0,why:'«on May 5th».'},
-     {txt:'Payments are due at the end of the month.',q:'Which sentence means the same?',o:['You must pay on the last days of the month.','You pay at the beginning of the month.','There are no payments.'],a:0,why:'«at the end of the month» = a fin de mes.'}],
-  E:[{p:['I was born','on','1998.'],bad:1,fix:'I was born in 1998.',why:'Años → «in».'},
-     {p:['We have a meeting','in','Monday morning.'],bad:1,fix:'We have a meeting on Monday morning.',why:'Día específico (Monday morning) → «on».'}],
-  B:[{cue:'La tienda cierra a medianoche.',t:['The','store','closes','at','midnight.'],x:['in','on'],ans:['The store closes at midnight.'],why:'at midnight.'},
-     {cue:'Compramos regalos en diciembre.',t:['We','buy','presents','in','December.'],x:['on','at'],ans:['We buy presents in December.'],why:'mes → in.'}],
-  J:[{s:['The bank opens.','The day is Saturday. The time is 9 a.m.'],use:'on … at',ans:['The bank opens on Saturday at (9|nine)( am| o\'clock|).','On Saturday the bank opens at (9|nine)( am| o\'clock|).'],why:'día → on; hora → at.'},
-     {s:['My parents got married.','It was the year 1990.'],use:'in',ans:['My parents got married in 1990.'],why:'año → in.'}]},
- 't3-tr': { n:'T3 · Present Continuous',
-  L:[{say:'Sorry, I can\'t talk now. I\'m waiting in line at the bank.',q:'Where is the speaker?',o:['At the bank','At home','At the supermarket'],a:0,why:'«I\'m waiting in line at the bank».'},
-     {say:'The store is having a sale this week, so a lot of people are buying shoes.',q:'Why are people buying shoes?',o:['There is a sale.','It\'s Christmas.','The shoes are new.'],a:0,why:'«The store is having a sale».'}],
-  R:[{txt:'Right now, Julio is working at the shop and his wife is looking after the baby.',q:'Which sentence is TRUE?',o:['Julio\'s wife is with the baby now.','Julio is with the baby now.','Julio is sleeping.'],a:0,why:'«his wife is looking after the baby».'},
-     {txt:'Prices are going up this month.',q:'Which sentence means the same?',o:['Things are becoming more expensive this month.','Things are cheaper this month.','Prices are the same.'],a:0,why:'«going up» = subiendo.'}],
-  E:[{p:['Listen!','The baby','cries.'],bad:2,fix:'Listen! The baby is crying.',why:'Algo que pasa ahora → is crying.'},
-     {p:['They','are saving','money for a new car.'],bad:-1,fix:'',why:'Está bien: acción en progreso.'}],
-  B:[{cue:'¿Qué estás comprando?',t:['What','are','you','buying?'],x:['do','buy'],ans:['What are you buying?'],why:'are + you + -ing.'},
-     {cue:'Ella no está trabajando hoy.',t:['She','isn\'t','working','today.'],x:['doesn\'t','work'],ans:['She isn\'t working today.'],why:'isn\'t + -ing.'}],
-  J:[{s:['Look at Ana.','She pays for her groceries right now.'],use:'is paying',ans:['(Look at Ana |)(she is|Ana is) paying for her groceries( right now|).'],why:'Ahora → is + -ing.'},
-     {c:'Convierte la oración en pregunta.',s:['They are opening a new store.'],use:'Are …?',ans:['Are they opening a new store?'],why:'Are + they + -ing.'}]},
- 't4-tr': { n:'T4 · Present Perfect (ever/never)',
-  L:[{say:'Have you ever bought anything online? No, I\'ve never done it. I prefer stores.',q:'Has the speaker bought online?',o:['No, never','Yes, many times','Yes, once'],a:0,why:'«I\'ve never done it».'},
-     {say:'I\'ve been to Cusco three times, but I\'ve never visited Machu Picchu.',q:'Where hasn\'t the speaker been?',o:['Machu Picchu','Cusco','Lima'],a:0,why:'«I\'ve never visited Machu Picchu».'}],
-  R:[{txt:'Carla has never opened a bank account. She keeps her money at home.',q:'Which sentence is TRUE?',o:['Carla doesn\'t have a bank account.','Carla has two bank accounts.','Carla works at a bank.'],a:0,why:'«has never opened a bank account».'},
-     {txt:'— Have you ever lost your wallet? — Yes, once, on a bus.',q:'Which sentence means the same?',o:['The speaker lost a wallet one time.','The speaker never lost a wallet.','The speaker lost a wallet many times.'],a:0,why:'«Yes, once» = una vez.'}],
-  E:[{p:['Have you','ever eat','ceviche?'],bad:1,fix:'Have you ever eaten ceviche?',why:'Present perfect: have + participio (eaten).'},
-     {p:['She','has never','travelled by plane.'],bad:-1,fix:'',why:'Está bien.'}],
-  B:[{cue:'Nunca he usado esta app.',t:['I\'ve','never','used','this','app.'],x:['use','ever'],ans:['I\'ve never used this app.'],why:'have + never + participio.'},
-     {cue:'¿Alguna vez has trabajado en una tienda?',t:['Have','you','ever','worked','in','a','shop?'],x:['Did','work'],ans:['Have you ever worked in a shop?'],why:'Have + you + ever + participio.'}],
-  J:[{c:'Escribe la pregunta con «ever».',s:['You — see — a snake?'],use:'Have … ever …?',ans:['Have you ever seen a snake?'],why:'see → seen.'},
-     {c:'Escribe que tu hermano NUNCA ha manejado un carro.',s:['my brother — drive — a car'],use:'never',ans:['My brother (has|\'s) never driven a car.'],why:'has + never + driven.'}]},
- 't5-tr': { n:'T5 · Present Perfect (just/already/yet)',
-  L:[{say:'I\'ve just paid the electricity bill, but I haven\'t paid the water bill yet.',q:'Which bill hasn\'t the speaker paid?',o:['The water bill','The electricity bill','Both'],a:0,why:'«haven\'t paid the water bill yet».'},
-     {say:'Don\'t buy milk. I\'ve already bought it.',q:'Why shouldn\'t the listener buy milk?',o:['The speaker bought it before.','The store is closed.','They don\'t like milk.'],a:0,why:'«I\'ve already bought it» = ya lo compré.'}],
-  R:[{txt:'— Has the package arrived yet? — Yes, it has just arrived. It\'s on the table.',q:'Which sentence is TRUE?',o:['The package arrived a moment ago.','The package hasn\'t arrived.','The package arrived last week.'],a:0,why:'«has just arrived» = acaba de llegar.'},
-     {txt:'We haven\'t decided yet.',q:'Which sentence means the same?',o:['We don\'t have a decision now.','We decided last week.','We decided a moment ago.'],a:0,why:'«haven\'t … yet» = todavía no.'}],
-  E:[{p:['I have','yet finished','my homework.'],bad:1,fix:'I have already finished my homework.',why:'En afirmativo se usa «already»; «yet» es para negativas y preguntas.'},
-     {p:['Have you','called the bank','yet?'],bad:-1,fix:'',why:'Está bien: «yet» al final de la pregunta.'}],
-  B:[{cue:'Acabo de llegar a casa.',t:['I\'ve','just','arrived','home.'],x:['yet','arrive'],ans:['I\'ve just arrived home.'],why:'have + just + participio.'},
-     {cue:'Ella todavía no ha comido.',t:['She','hasn\'t','eaten','yet.'],x:['already','ate'],ans:['She hasn\'t eaten yet.'],why:'hasn\'t + participio + yet.'}],
-  J:[{c:'Escribe que ya enviaste el correo.',s:['I — send — the email'],use:'already',ans:['I (have|\'ve) already sent the email.','I (have|\'ve) sent the email already.'],why:'have + already + sent.'},
-     {c:'Escribe la pregunta: ¿ya llegó el técnico?',s:['the technician — arrive'],use:'… yet?',ans:['Has the technician arrived yet?'],why:'Has + sujeto + participio + yet?'}]},
- 't6-tr': { n:'T6 · Present Simple Negative (3rd)',
-  L:[{say:'This store doesn\'t accept cards. It only takes cash.',q:'How can you pay in this store?',o:['Cash only','Card only','Cash or card'],a:0,why:'«doesn\'t accept cards».'},
-     {say:'My neighbor doesn\'t have a car, so he takes the bus to work.',q:'How does the neighbor go to work?',o:['By bus','By car','On foot'],a:0,why:'«doesn\'t have a car … takes the bus».'}],
-  R:[{txt:'The pharmacy doesn\'t open on Sundays, and it doesn\'t deliver at night.',q:'Which sentence is TRUE?',o:['You can\'t buy at the pharmacy on Sunday.','The pharmacy opens every day.','The pharmacy delivers at night.'],a:0,why:'«doesn\'t open on Sundays».'},
-     {txt:'Mr. Rojas doesn\'t charge for delivery.',q:'Which sentence means the same?',o:['Delivery is free with Mr. Rojas.','Delivery is expensive.','Mr. Rojas doesn\'t deliver.'],a:0,why:'«doesn\'t charge» = no cobra.'}],
-  E:[{p:['The bus','don\'t stop','here.'],bad:1,fix:'The bus doesn\'t stop here.',why:'the bus = it → doesn\'t.'},
-     {p:['She','doesn\'t needs','a new phone.'],bad:1,fix:'She doesn\'t need a new phone.',why:'Después de doesn\'t: verbo base (need).'}],
-  B:[{cue:'Él no trabaja los fines de semana.',t:['He','doesn\'t','work','on','weekends.'],x:['don\'t','works'],ans:['He doesn\'t work on weekends.'],why:'doesn\'t + verbo base.'},
-     {cue:'Esta tienda no vende pan.',t:['This','store','doesn\'t','sell','bread.'],x:['don\'t','sells'],ans:['This store doesn\'t sell bread.'],why:'it → doesn\'t sell.'}],
-  J:[{c:'Escribe la oración en NEGATIVO.',s:['My sister likes shopping.'],use:'doesn\'t',ans:['My sister (doesn\'t|does not) like shopping.'],why:'doesn\'t + like.'},
-     {c:'Escribe la oración en NEGATIVO.',s:['The restaurant has a menu in English.'],use:'doesn\'t',ans:['The restaurant (doesn\'t|does not) have a menu in English.'],why:'has → doesn\'t have.'}]},
- 't7-tr': { n:'T7 · Present Simple Questions',
-  L:[{say:'How much does this jacket cost? It costs eighty soles.',q:'How much is the jacket?',o:['Eighty soles','Eighteen soles','Eight soles'],a:0,why:'«eighty» = 80.'},
-     {say:'Do you deliver to Tingo María? Yes, we do. It takes two days.',q:'How long does delivery take?',o:['Two days','Two weeks','One day'],a:0,why:'«It takes two days».'}],
-  R:[{txt:'— What time does the market close? — It closes at six, but on Sundays it closes at two.',q:'Which sentence is TRUE?',o:['On Sundays the market closes early.','The market closes at two every day.','The market is closed on Sundays.'],a:0,why:'Domingo cierra a las 2.'},
-     {txt:'— Does your brother work at the bank? — No, he doesn\'t. He works at a hotel.',q:'Which sentence means the same?',o:['The brother\'s job is at a hotel.','The brother works at the bank.','The brother doesn\'t work.'],a:0,why:'«He works at a hotel».'}],
-  E:[{p:['Where','does she','buys her clothes?'],bad:2,fix:'Where does she buy her clothes?',why:'Después de does: verbo base.'},
-     {p:['Do','your parents','live near here?'],bad:-1,fix:'',why:'Está bien: they → Do.'}],
-  B:[{cue:'¿Cuánto cuesta esto?',t:['How','much','does','this','cost?'],x:['many','costs'],ans:['How much does this cost?'],why:'How much + does + cost.'},
-     {cue:'¿Aceptan tarjetas?',t:['Do','you','accept','cards?'],x:['Does','accepts'],ans:['Do you accept cards?'],why:'Do + you + verbo base.'}],
-  J:[{c:'Escribe la pregunta para esta respuesta (usa What time).',s:['— …?','— The bank opens at nine.'],use:'What time …?',ans:['What time does the bank open?'],why:'What time + does + it + open.'},
-     {c:'Convierte la oración en pregunta.',s:['She pays by card.'],use:'Does …?',ans:['Does she pay by card?'],why:'Does + she + pay.'}]},
- 't8-tr': { n:'T8 · Word Order with Adverbials',
-  L:[{say:'I go to the market every Saturday with my mother.',q:'Who goes with the speaker?',o:['The mother','The father','Nobody'],a:0,why:'«with my mother».'},
-     {say:'She speaks English very well, and she works hard every day.',q:'How does she speak English?',o:['Very well','Badly','A little'],a:0,why:'«speaks English very well».'}],
-  R:[{txt:'Paul usually buys fruit at the market on Sundays.',q:'Which sentence is TRUE?',o:['Paul normally buys fruit on Sundays.','Paul never buys fruit.','Paul buys fruit at the supermarket.'],a:0,why:'«usually … on Sundays».'},
-     {txt:'We met our neighbors at the bank yesterday.',q:'Which sentence means the same?',o:['Yesterday, at the bank, we saw our neighbors.','Our neighbors work at the bank.','We will meet our neighbors tomorrow.'],a:0,why:'Lugar + tiempo al final.'}],
-  E:[{p:['I like','very much','pizza.'],bad:1,fix:'I like pizza very much.',why:'«very much» va al final, después del objeto: like pizza very much.'},
-     {p:['She','drinks coffee','every morning.'],bad:-1,fix:'',why:'Está bien: verbo + objeto + tiempo.'}],
-  B:[{cue:'Él habla inglés muy bien.',t:['He','speaks','English','very','well.'],x:['good','much'],ans:['He speaks English very well.'],why:'verbo + objeto + cómo.'},
-     {cue:'Vemos a nuestros amigos en el parque los domingos.',t:['We','see','our','friends','at','the','park','on','Sundays.'],x:['sees','Sundays on'],ans:['We see our friends at the park on Sundays.'],why:'verbo + objeto + lugar + tiempo.'}],
-  J:[{c:'Ordena todo en UNA oración: quién + qué + dónde + cuándo.',s:['my father — reads the newspaper — in the kitchen — every morning'],use:'orden correcto',ans:['My father reads the newspaper in the kitchen every morning.','Every morning my father reads the newspaper in the kitchen.'],why:'sujeto + verbo + objeto + lugar + tiempo.'},
-     {c:'Ordena todo en UNA oración.',s:['I — bought — a new phone — at the mall — last week'],use:'orden correcto',ans:['I bought a new phone at the mall last week.','Last week I bought a new phone at the mall.'],why:'sujeto + verbo + objeto + lugar + tiempo.'}]},
+ "a1-some-any-tr": {
+  "n": "T1 · A, an, some, any",
+  "L": [
+   {
+    "say": "Are there any taxis at the station? Yes, there are some outside.",
+    "q": "Are there taxis at the station?",
+    "o": [
+     "Yes, some",
+     "No, none",
+     "Only one"
+    ],
+    "a": 0,
+    "why": "«there are some outside»."
+   },
+   {
+    "say": "I don't have any change. Can you pay the driver?",
+    "q": "What does the speaker need?",
+    "o": [
+     "Someone to pay",
+     "A new car",
+     "Directions"
+    ],
+    "a": 0,
+    "why": "«I don't have any change» = no tengo sencillo."
+   },
+   {
+    "say": "I have an appointment with a doctor at the hospital near my house.",
+    "q": "Where is the appointment?",
+    "o": [
+     "At the hospital",
+     "At the school",
+     "At home"
+    ],
+    "a": 0,
+    "why": "«at the hospital near my house» = un hospital en particular."
+   },
+   {
+    "say": "My cousin is an engineer and her husband is a nurse.",
+    "q": "What is the husband's job?",
+    "o": [
+     "Nurse",
+     "Engineer",
+     "Doctor"
+    ],
+    "a": 0,
+    "why": "Profesiones: «an engineer», «a nurse»."
+   }
+  ],
+  "R": [
+   {
+    "txt": "There aren't any seats on the 8:00 bus, but there are some on the 9:00 bus.",
+    "q": "Which bus has seats?",
+    "o": [
+     "The 9:00 bus",
+     "The 8:00 bus",
+     "No bus"
+    ],
+    "a": 0,
+    "why": "«there are some on the 9:00 bus»."
+   },
+   {
+    "txt": "Would you like some coffee before the trip?",
+    "q": "Which sentence means the same?",
+    "o": [
+     "The speaker is offering coffee.",
+     "The speaker wants coffee.",
+     "There isn't any coffee."
+    ],
+    "a": 0,
+    "why": "En ofrecimientos usamos «some»."
+   },
+   {
+    "txt": "I bought a shirt and a jacket. The shirt was cheap, but the jacket was expensive.",
+    "q": "What was expensive?",
+    "o": [
+     "The jacket",
+     "The shirt",
+     "Both"
+    ],
+    "a": 0,
+    "why": "«the jacket was expensive»."
+   },
+   {
+    "txt": "The Amazon is the biggest river in Peru.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "There is no river in Peru bigger than the Amazon.",
+     "The Amazon is a small river.",
+     "The Amazon is a city."
+    ],
+    "a": 0,
+    "why": "Ríos llevan «the»: the Amazon."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "There are",
+     "any",
+     "buses on Sunday."
+    ],
+    "bad": 1,
+    "fix": "There are some buses on Sunday.",
+    "why": "En afirmativo: «some»."
+   },
+   {
+    "p": [
+     "We don't have",
+     "any",
+     "gas in the car."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: negativo → any."
+   },
+   {
+    "p": [
+     "She works",
+     "as a architect",
+     "in Lima."
+    ],
+    "bad": 1,
+    "fix": "She works as an architect in Lima.",
+    "why": "Antes de sonido vocal → «an architect»."
+   },
+   {
+    "p": [
+     "I play",
+     "the football",
+     "with my friends."
+    ],
+    "bad": 1,
+    "fix": "I play football with my friends.",
+    "why": "Con deportes no usamos «the»."
+   }
+  ],
+  "B": [
+   {
+    "cue": "¿Hay alguna gasolinera cerca?",
+    "t": [
+     "Is",
+     "there",
+     "any",
+     "gas",
+     "station",
+     "near",
+     "here?"
+    ],
+    "x": [
+     "some",
+     "are"
+    ],
+    "ans": [
+     "Is there any gas station near here?"
+    ],
+    "why": "pregunta → any."
+   },
+   {
+    "cue": "Necesito algunas monedas.",
+    "t": [
+     "I",
+     "need",
+     "some",
+     "coins."
+    ],
+    "x": [
+     "any",
+     "coin"
+    ],
+    "ans": [
+     "I need some coins."
+    ],
+    "why": "afirmativo → some."
+   },
+   {
+    "cue": "Esperé una hora en el banco.",
+    "t": [
+     "I",
+     "waited",
+     "an",
+     "hour",
+     "at",
+     "the",
+     "bank."
+    ],
+    "x": [
+     "a",
+     "on"
+    ],
+    "ans": [
+     "I waited an hour at the bank."
+    ],
+    "why": "hour suena con vocal → an hour; el banco en particular → the bank."
+   },
+   {
+    "cue": "La luna está muy brillante esta noche.",
+    "t": [
+     "The",
+     "moon",
+     "is",
+     "very",
+     "bright",
+     "tonight."
+    ],
+    "x": [
+     "A",
+     "An"
+    ],
+    "ans": [
+     "The moon is very bright tonight."
+    ],
+    "why": "Solo hay una luna → the."
+   }
+  ],
+  "J": [
+   {
+    "c": "Escribe la oración en NEGATIVO.",
+    "s": [
+     "There are some people on the bus."
+    ],
+    "use": "any",
+    "ans": [
+     "There (aren't|are not) any people on the bus."
+    ],
+    "why": "negativo → any."
+   },
+   {
+    "c": "Convierte la oración en pregunta.",
+    "s": [
+     "They have some tickets."
+    ],
+    "use": "Do … any …?",
+    "ans": [
+     "Do they have any tickets?"
+    ],
+    "why": "pregunta → any."
+   },
+   {
+    "s": [
+     "I saw a dog in the street.",
+     "The dog was very small."
+    ],
+    "use": "the",
+    "ans": [
+     "I saw a dog in the street (and |)the dog was very small.",
+     "The dog that I saw in the street was very small.",
+     "The dog I saw in the street was very small."
+    ],
+    "why": "Primera vez «a dog», después «the dog»."
+   },
+   {
+    "s": [
+     "My mother has a job.",
+     "She works at a university. She teaches."
+    ],
+    "use": "a",
+    "ans": [
+     "My mother is a teacher at a university.",
+     "My mother is a university teacher.",
+     "My mother teaches at a university."
+    ],
+    "why": "Profesión → a teacher."
+   }
+  ]
+ },
+ "a1-how-much-how-many-tr": {
+  "n": "T2 · How much, how many",
+  "L": [
+   {
+    "say": "How many buses go to Huánuco every day? About six.",
+    "q": "How many buses go to Huánuco?",
+    "o": [
+     "About six",
+     "About sixteen",
+     "Only one"
+    ],
+    "a": 0,
+    "why": "«About six» = unos seis."
+   },
+   {
+    "say": "How much luggage can I take? You can take twenty kilos.",
+    "q": "What is the limit?",
+    "o": [
+     "Twenty kilos",
+     "Two bags",
+     "Ten kilos"
+    ],
+    "a": 0,
+    "why": "luggage es incontable → How much."
+   }
+  ],
+  "R": [
+   {
+    "txt": "There isn't much traffic in the morning, but there are many cars after five.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "The traffic is worse after five.",
+     "There is a lot of traffic in the morning.",
+     "There are no cars after five."
+    ],
+    "a": 0,
+    "why": "«many cars after five»."
+   },
+   {
+    "txt": "— How much money do you need for the taxi? — About fifteen soles.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "The taxi costs around fifteen soles.",
+     "The taxi costs fifty soles.",
+     "The taxi is free."
+    ],
+    "a": 0,
+    "why": "money es incontable → How much."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "How many",
+     "water",
+     "do you need for the trip?"
+    ],
+    "bad": 0,
+    "fix": "How much water do you need for the trip?",
+    "why": "water es incontable → How much."
+   },
+   {
+    "p": [
+     "How many",
+     "tickets",
+     "do we need?"
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: tickets es contable."
+   }
+  ],
+  "B": [
+   {
+    "cue": "¿Cuánto tiempo toma el viaje?",
+    "t": [
+     "How",
+     "much",
+     "time",
+     "does",
+     "the",
+     "trip",
+     "take?"
+    ],
+    "x": [
+     "many",
+     "times"
+    ],
+    "ans": [
+     "How much time does the trip take?"
+    ],
+    "why": "time (duración) es incontable → How much."
+   },
+   {
+    "cue": "¿Cuántas paradas hay?",
+    "t": [
+     "How",
+     "many",
+     "stops",
+     "are",
+     "there?"
+    ],
+    "x": [
+     "much",
+     "is"
+    ],
+    "ans": [
+     "How many stops are there?"
+    ],
+    "why": "stops (contable) → How many + are."
+   }
+  ],
+  "J": [
+   {
+    "c": "Escribe la pregunta para esta respuesta (usa How many).",
+    "s": [
+     "— …?",
+     "— There are four people in my car."
+    ],
+    "use": "How many …?",
+    "ans": [
+     "How many people are there in your car?",
+     "How many people are (there |)in your car?"
+    ],
+    "why": "people (contable) → How many."
+   },
+   {
+    "c": "Escribe la pregunta para esta respuesta (usa How much).",
+    "s": [
+     "— …?",
+     "— The ticket costs thirty soles."
+    ],
+    "use": "How much …?",
+    "ans": [
+     "How much does the ticket cost?",
+     "How much is the ticket?"
+    ],
+    "why": "precio → How much."
+   }
+  ]
+ }
 };
 const FMT = {
   L:{i:'🎧',n:'Escucha',c:'Escucha y elige la respuesta correcta.',e:'Listen and choose the correct answer.'},

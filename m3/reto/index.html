@@ -2,9 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reto del tema · A1 · Módulo 3 · JUCUM English Center</title>
+<title>Reto del tema · A1 · Módulo 1 · JUCUM English Center</title>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<!-- 🌳 RETO-DEL-TEMA (16-dic-2026 · A1 · Módulo 3) · Riego de «Mi bosque»: 5 preguntas tipo examen de UN tema (escucha, lectura con
+<!-- 🌳 RETO-DEL-TEMA (16-dic-2026 · A1 · Módulo 1) · Riego de «Mi bosque»: 5 preguntas tipo examen de UN tema (escucha, lectura con
      paráfrasis, encontrar el error, construir con fichas trampa, unir oraciones escribiendo). Florece con 4/5 (80 %).
      Uso: index.html?t=<id del Transform> (ver las claves del BANCO). La plataforma añade jucum_uid/jucum_mod/jucum_act=riego-<id>. -->
 <style>
@@ -80,7 +80,7 @@ textarea:focus{border-color:var(--lp);background:#FFFDF6}
 <body data-level="a1">
 <div class="mat">
   <div class="mhead"><button class="mback" type="button" aria-label="Volver" onclick="volver()">←</button>
-    <div class="mh-info"><b id="hT">🎯 Reto del tema</b><span id="hS">A1 · Módulo 3 · Riego de Mi bosque</span></div>
+    <div class="mh-info"><b id="hT">🎯 Reto del tema</b><span id="hS">A1 · Módulo 1 · Riego de Mi bosque</span></div>
     <div class="mh-count" id="hC">0/5</div></div>
   <div class="pbar"><div class="pfill" id="pf"></div></div>
   <div class="mbody" id="app"></div>
@@ -90,72 +90,280 @@ textarea:focus{border-color:var(--lp);background:#FFFDF6}
    L = escucha · R = lectura (paráfrasis/verdadero) · E = encuentra el error · B = construye (con fichas trampa) · J = une las oraciones
    En J, "(a|b)" marca variantes aceptadas y "(a|)" algo opcional. Se ignoran mayúsculas, puntuación y contracciones. */
 const BANK = {
- 'g1-tr': { n:'T1 · Countable vs Uncountable + How much / How many',
-  L:[{say:'How many buses go to Huánuco every day? About six.',q:'How many buses go to Huánuco?',o:['About six','About sixteen','Only one'],a:0,why:'«About six» = unos seis.'},
-     {say:'How much luggage can I take? You can take twenty kilos.',q:'What is the limit?',o:['Twenty kilos','Two bags','Ten kilos'],a:0,why:'luggage es incontable → How much.'}],
-  R:[{txt:'There isn\'t much traffic in the morning, but there are many cars after five.',q:'Which sentence is TRUE?',o:['The traffic is worse after five.','There is a lot of traffic in the morning.','There are no cars after five.'],a:0,why:'«many cars after five».'},
-     {txt:'— How much money do you need for the taxi? — About fifteen soles.',q:'Which sentence means the same?',o:['The taxi costs around fifteen soles.','The taxi costs fifty soles.','The taxi is free.'],a:0,why:'money es incontable → How much.'}],
-  E:[{p:['How many','water','do you need for the trip?'],bad:0,fix:'How much water do you need for the trip?',why:'water es incontable → How much.'},
-     {p:['How many','tickets','do we need?'],bad:-1,fix:'',why:'Está bien: tickets es contable.'}],
-  B:[{cue:'¿Cuánto tiempo toma el viaje?',t:['How','much','time','does','the','trip','take?'],x:['many','times'],ans:['How much time does the trip take?'],why:'time (duración) es incontable → How much.'},
-     {cue:'¿Cuántas paradas hay?',t:['How','many','stops','are','there?'],x:['much','is'],ans:['How many stops are there?'],why:'stops (contable) → How many + are.'}],
-  J:[{c:'Escribe la pregunta para esta respuesta (usa How many).',s:['— …?','— There are four people in my car.'],use:'How many …?',ans:['How many people are there in your car?','How many people are (there |)in your car?'],why:'people (contable) → How many.'},
-     {c:'Escribe la pregunta para esta respuesta (usa How much).',s:['— …?','— The ticket costs thirty soles.'],use:'How much …?',ans:['How much does the ticket cost?','How much is the ticket?'],why:'precio → How much.'}]},
- 'g2-tr': { n:'T2 · Some / Any',
-  L:[{say:'Are there any taxis at the station? Yes, there are some outside.',q:'Are there taxis at the station?',o:['Yes, some','No, none','Only one'],a:0,why:'«there are some outside».'},
-     {say:'I don\'t have any change. Can you pay the driver?',q:'What does the speaker need?',o:['Someone to pay','A new car','Directions'],a:0,why:'«I don\'t have any change» = no tengo sencillo.'}],
-  R:[{txt:'There aren\'t any seats on the 8:00 bus, but there are some on the 9:00 bus.',q:'Which bus has seats?',o:['The 9:00 bus','The 8:00 bus','No bus'],a:0,why:'«there are some on the 9:00 bus».'},
-     {txt:'Would you like some coffee before the trip?',q:'Which sentence means the same?',o:['The speaker is offering coffee.','The speaker wants coffee.','There isn\'t any coffee.'],a:0,why:'En ofrecimientos usamos «some».'}],
-  E:[{p:['There are','any','buses on Sunday.'],bad:1,fix:'There are some buses on Sunday.',why:'En afirmativo: «some».'},
-     {p:['We don\'t have','any','gas in the car.'],bad:-1,fix:'',why:'Está bien: negativo → any.'}],
-  B:[{cue:'¿Hay alguna gasolinera cerca?',t:['Is','there','any','gas','station','near','here?'],x:['some','are'],ans:['Is there any gas station near here?'],why:'pregunta → any.'},
-     {cue:'Necesito algunas monedas.',t:['I','need','some','coins.'],x:['any','coin'],ans:['I need some coins.'],why:'afirmativo → some.'}],
-  J:[{c:'Escribe la oración en NEGATIVO.',s:['There are some people on the bus.'],use:'any',ans:['There (aren\'t|are not) any people on the bus.'],why:'negativo → any.'},
-     {c:'Convierte la oración en pregunta.',s:['They have some tickets.'],use:'Do … any …?',ans:['Do they have any tickets?'],why:'pregunta → any.'}]},
- 'g3-tr': { n:'T3 · Future: going to + will',
-  L:[{say:'We\'re going to travel to Lima next week. We bought the tickets yesterday.',q:'Why does the speaker use «going to»?',o:['It\'s a plan already made.','It\'s a sudden decision.','It\'s a promise.'],a:0,why:'Plan ya decidido → going to.'},
-     {say:'The bus is late. I\'ll take a taxi.',q:'What will the speaker do?',o:['Take a taxi','Wait for the bus','Walk'],a:0,why:'Decisión del momento → will.'}],
-  R:[{txt:'Look at those clouds! It\'s going to rain. I\'ll get my umbrella.',q:'Which sentence is TRUE?',o:['The speaker decides to get an umbrella now.','It is raining now.','The speaker doesn\'t have an umbrella.'],a:0,why:'«I\'ll get» = decisión ahora.'},
-     {txt:'I think the new road will be ready next year.',q:'Which sentence means the same?',o:['The speaker predicts the road will be finished next year.','The road is ready now.','The road won\'t be ready.'],a:0,why:'Predicción con «I think … will».'}],
-  E:[{p:['I','going to','visit my aunt on Sunday.'],bad:1,fix:'I am going to visit my aunt on Sunday.',why:'Falta «am»: I am going to.'},
-     {p:['Don\'t worry,','I\'ll','help you with your bags.'],bad:-1,fix:'',why:'Está bien: ofrecimiento → will.'}],
-  B:[{cue:'Vamos a tomar el tren de las siete.',t:['We\'re','going','to','take','the','seven','o\'clock','train.'],x:['will','taking'],ans:['We\'re going to take the seven o\'clock train.'],why:'plan → going to + verbo base.'},
-     {cue:'Creo que llegaremos tarde.',t:['I','think','we\'ll','be','late.'],x:['going','are'],ans:['I think we\'ll be late.'],why:'predicción → will.'}],
-  J:[{s:['My brother has a plan.','He buys a motorcycle next month.'],use:'is going to',ans:['My brother is going to buy a motorcycle next month.','Next month my brother is going to buy a motorcycle.'],why:'plan → is going to + buy.'},
-     {s:['The phone is ringing.','My decision now: I answer it.'],use:'I\'ll',ans:['The phone is ringing (so |)I will answer it.','I will answer (it|the phone).'],why:'decisión espontánea → will.'}]},
- 'g4-tr': { n:'T4 · Have to + Should',
-  L:[{say:'You have to show your ID to get on the plane.',q:'Is showing your ID necessary?',o:['Yes, it\'s necessary.','No, it\'s optional.','Only for children.'],a:0,why:'«have to» = obligación.'},
-     {say:'You should leave early. The traffic is bad on Fridays.',q:'What is the speaker giving?',o:['Advice','An order from the police','A rule'],a:0,why:'«should» = consejo.'}],
-  R:[{txt:'Drivers have to stop at red lights. They should also be careful with people on bikes.',q:'Which sentence is TRUE?',o:['Stopping at red lights is obligatory.','Drivers don\'t have to stop.','Bikes have to stop for cars.'],a:0,why:'«have to stop» = obligación.'},
-     {txt:'You don\'t have to buy a ticket for children under five.',q:'Which sentence means the same?',o:['Small children travel free.','Children must buy a ticket.','Children can\'t travel.'],a:0,why:'«don\'t have to» = no es necesario.'}],
-  E:[{p:['She','has to','to wear a uniform at work.'],bad:2,fix:'She has to wear a uniform at work.',why:'has to + verbo base (sin otro «to»).'},
-     {p:['You','shouldn\'t drive','when you are tired.'],bad:-1,fix:'',why:'Está bien.'}],
-  B:[{cue:'Tengo que cambiar de bus en el terminal.',t:['I','have','to','change','buses','at','the','terminal.'],x:['should','changing'],ans:['I have to change buses at the terminal.'],why:'have to + verbo base.'},
-     {cue:'Deberías revisar las llantas.',t:['You','should','check','the','tires.'],x:['to','checks'],ans:['You should check the tires.'],why:'should + verbo base.'}],
-  J:[{c:'Escribe un CONSEJO para tu amigo.',s:['Your friend is lost in a new city.'],use:'should',ans:['You should (ask someone for directions|ask for directions|use a map|call someone|take a taxi|use your phone).'],why:'should + verbo base.'},
-     {c:'Escribe la REGLA con «have to».',s:['Rule: all passengers wear a seat belt.'],use:'have to',ans:['(All |)passengers have to wear a seat belt.'],why:'Regla → have to.'}]},
- 'g5-tr': { n:'T5 · Present Perfect (since / for) + Been vs Gone',
-  L:[{say:'I\'ve lived in Tingo María for ten years.',q:'How long has the speaker lived there?',o:['Ten years','Since ten o\'clock','Two years'],a:0,why:'«for ten years» = durante diez años.'},
-     {say:'Where\'s Rosa? She\'s gone to the bus station. She\'ll be back soon.',q:'Where is Rosa now?',o:['At the bus station','At home','In Lima'],a:0,why:'«has gone» = se fue y está allá todavía.'}],
-  R:[{txt:'Pedro has worked as a taxi driver since 2020. He has been to every city in the region.',q:'Which sentence is TRUE?',o:['Pedro started as a taxi driver in 2020.','Pedro stopped driving in 2020.','Pedro has never traveled.'],a:0,why:'«since 2020» = desde 2020.'},
-     {txt:'My parents have been to Cusco, but they are home now.',q:'Which sentence means the same?',o:['They visited Cusco and came back.','They are in Cusco now.','They never went to Cusco.'],a:0,why:'«have been» = fueron y volvieron.'}],
-  E:[{p:['We have known','our teacher','since three years.'],bad:2,fix:'We have known our teacher for three years.',why:'Periodo de tiempo → «for».'},
-     {p:['He has','been here','since Monday.'],bad:-1,fix:'',why:'Está bien: punto de inicio → since.'}],
-  B:[{cue:'Ella ha trabajado aquí desde enero.',t:['She','has','worked','here','since','January.'],x:['for','works'],ans:['She has worked here since January.'],why:'desde → since.'},
-     {cue:'Hemos esperado durante dos horas.',t:['We','have','waited','for','two','hours.'],x:['since','wait'],ans:['We have waited for two hours.'],why:'durante → for.'}],
-  J:[{s:['I started to drive in 2018.','I still drive today.'],use:'since',ans:['I (have|\'ve) (driven|been driving) since 2018.'],why:'since + año.'},
-     {s:['My uncle traveled to Lima.','He is still in Lima now.'],use:'has gone',ans:['My uncle (has|\'s) gone to Lima.'],why:'Sigue allá → has gone.'}]},
- 'g6-tr': { n:'T6 · First Conditional + Zero Conditional',
-  L:[{say:'If you miss the last bus, you\'ll have to take a taxi.',q:'What happens if you miss the last bus?',o:['You take a taxi.','You walk home.','You sleep at the station.'],a:0,why:'1er condicional: if + presente, will + verbo.'},
-     {say:'If you heat ice, it melts.',q:'What kind of sentence is this?',o:['A general fact','A promise','A plan'],a:0,why:'Condicional cero = hechos generales.'}],
-  R:[{txt:'If it rains tomorrow, we won\'t go to the waterfall. We\'ll stay in town.',q:'Which sentence is TRUE?',o:['Rain will change their plans.','They will go to the waterfall in the rain.','It is raining now.'],a:0,why:'«If it rains, we won\'t go».'},
-     {txt:'If you press this button, the door opens.',q:'Which sentence means the same?',o:['Pressing the button always opens the door.','The door never opens.','You open the door with a key.'],a:0,why:'Condicional cero = siempre pasa.'}],
-  E:[{p:['If you','will study,','you will pass.'],bad:1,fix:'If you study, you will pass.',why:'Después de «if» va presente, no will.'},
-     {p:['If I see Ana,','I\'ll give her','your message.'],bad:-1,fix:'',why:'Está bien.'}],
-  B:[{cue:'Si llegas temprano, encontrarás asiento.',t:['If','you','arrive','early,','you\'ll','find','a','seat.'],x:['will','arrives'],ans:['If you arrive early, you\'ll find a seat.'],why:'if + presente, will + verbo.'},
-     {cue:'Si no comes, te da hambre.',t:['If','you','don\'t','eat,','you','get','hungry.'],x:['will','won\'t'],ans:['If you don\'t eat, you get hungry.'],why:'Hecho general → presente + presente.'}],
-  J:[{s:['Maybe the traffic is bad.','Then we will be late.'],use:'If',ans:['If the traffic is bad (we will|we\'ll) be late.','We will be late if the traffic is bad.'],why:'If + presente, will + verbo.'},
-     {s:['You mix blue and yellow.','You always get green.'],use:'If',ans:['If you mix blue and yellow you (always |)get green.','You (always |)get green if you mix blue and yellow.'],why:'Hecho general → condicional cero.'}]},
+ "a1-there-is-are-places-tr": {
+  "n": "T1 · There is, there are: places",
+  "L": [
+   {
+    "say": "There are two bedrooms in the apartment, but there isn't a garden.",
+    "q": "What doesn't the apartment have?",
+    "o": [
+     "A garden",
+     "Bedrooms",
+     "A kitchen"
+    ],
+    "a": 0,
+    "why": "«there isn't a garden» = no hay jardín."
+   },
+   {
+    "say": "Is there a bus to the airport? Yes, there is. It's every thirty minutes.",
+    "q": "How often is the bus?",
+    "o": [
+     "Every thirty minutes",
+     "Every hour",
+     "Once a day"
+    ],
+    "a": 0,
+    "why": "«every thirty minutes»."
+   }
+  ],
+  "R": [
+   {
+    "txt": "My office is on the third floor. There are five desks and there is a small kitchen. My boss is very friendly.",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "There is a kitchen in the office.",
+     "The office is on the first floor.",
+     "There are fifteen desks."
+    ],
+    "a": 0,
+    "why": "«there is a small kitchen»."
+   },
+   {
+    "txt": "There aren't any students in the classroom. They are in the yard.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "The classroom is empty because the students are outside.",
+     "The students are in the classroom.",
+     "There is one student in the classroom."
+    ],
+    "a": 0,
+    "why": "«There aren't any students» = no hay alumnos."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "There",
+     "is",
+     "many people at the market today."
+    ],
+    "bad": 1,
+    "fix": "There are many people at the market today.",
+    "why": "«many people» es plural → there are."
+   },
+   {
+    "p": [
+     "The rooms",
+     "are",
+     "clean, and there is a TV."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien."
+   }
+  ],
+  "B": [
+   {
+    "cue": "¿Hay un cajero automático cerca?",
+    "t": [
+     "Is",
+     "there",
+     "an",
+     "ATM",
+     "near",
+     "here?"
+    ],
+    "x": [
+     "Are",
+     "it"
+    ],
+    "ans": [
+     "Is there an ATM near here?"
+    ],
+    "why": "Is there + an + singular."
+   },
+   {
+    "cue": "Las tiendas están cerradas hoy.",
+    "t": [
+     "The",
+     "shops",
+     "are",
+     "closed",
+     "today."
+    ],
+    "x": [
+     "is",
+     "there"
+    ],
+    "ans": [
+     "The shops are closed today."
+    ],
+    "why": "shops (plural) → are."
+   }
+  ],
+  "J": [
+   {
+    "s": [
+     "My town has a big plaza.",
+     "The plaza is very beautiful."
+    ],
+    "use": "there is … it is",
+    "ans": [
+     "There is a big plaza in my town and it is very beautiful.",
+     "In my town there is a big plaza and it is very beautiful.",
+     "There is a big plaza in my town it is very beautiful."
+    ],
+    "why": "«there is» presenta; «it is» describe."
+   },
+   {
+    "s": [
+     "The hotel has three restaurants.",
+     "They are expensive."
+    ],
+    "use": "there are",
+    "ans": [
+     "There are three restaurants in the hotel and they are expensive.",
+     "There are three (expensive |)restaurants in the hotel( and they are expensive|).",
+     "In the hotel there are three restaurants and they are expensive."
+    ],
+    "why": "plural → there are … they are."
+   }
+  ]
+ },
+ "a1-instructions-directions-tr": {
+  "n": "T2 · Instructions and directions",
+  "L": [
+   {
+    "say": "Don't use your phone in class. Turn it off and put it in your bag.",
+    "q": "What should students do with their phones?",
+    "o": [
+     "Turn them off and put them away",
+     "Use them in class",
+     "Give them to the teacher"
+    ],
+    "a": 0,
+    "why": "«Turn it off and put it in your bag» = apágalo y guárdalo."
+   },
+   {
+    "say": "Go straight, then turn left at the bank. The pharmacy is on your right.",
+    "q": "Where do you turn left?",
+    "o": [
+     "At the bank",
+     "At the pharmacy",
+     "At the school"
+    ],
+    "a": 0,
+    "why": "«turn left at the bank»."
+   }
+  ],
+  "R": [
+   {
+    "txt": "Please don't walk on the grass. Use the path.",
+    "q": "Which sentence means the same?",
+    "o": [
+     "Walk on the path, not on the grass.",
+     "You can walk on the grass.",
+     "The path is closed."
+    ],
+    "a": 0,
+    "why": "«don't walk on the grass» = no pises el pasto."
+   },
+   {
+    "txt": "Wash your hands before you eat. Don't forget!",
+    "q": "Which sentence is TRUE?",
+    "o": [
+     "You should wash your hands first, then eat.",
+     "You wash your hands after eating.",
+     "It is not important to wash your hands."
+    ],
+    "a": 0,
+    "why": "«before you eat» = antes de comer."
+   }
+  ],
+  "E": [
+   {
+    "p": [
+     "Not",
+     "open",
+     "the window, please. It's cold."
+    ],
+    "bad": 0,
+    "fix": "Don't open the window, please. It's cold.",
+    "why": "Imperativo negativo: «Don't» + verbo."
+   },
+   {
+    "p": [
+     "Please",
+     "sit down",
+     "and open your books."
+    ],
+    "bad": -1,
+    "fix": "",
+    "why": "Está bien: imperativos «sit down» y «open»."
+   }
+  ],
+  "B": [
+   {
+    "cue": "No llegues tarde mañana.",
+    "t": [
+     "Don't",
+     "be",
+     "late",
+     "tomorrow."
+    ],
+    "x": [
+     "Not",
+     "are"
+    ],
+    "ans": [
+     "Don't be late tomorrow."
+    ],
+    "why": "Don't + be."
+   },
+   {
+    "cue": "Por favor, cierra la puerta.",
+    "t": [
+     "Please",
+     "close",
+     "the",
+     "door."
+    ],
+    "x": [
+     "closes",
+     "to"
+    ],
+    "ans": [
+     "Please close the door."
+    ],
+    "why": "Imperativo: verbo base sin sujeto."
+   }
+  ],
+  "J": [
+   {
+    "c": "Escribe una instrucción para tu amigo: que NO toque el perro.",
+    "s": [
+     "The dog is not friendly."
+    ],
+    "use": "Don't",
+    "ans": [
+     "(Don't|Do not) touch the dog( please|).",
+     "Please (don't|do not) touch the dog."
+    ],
+    "why": "Don't + verbo base."
+   },
+   {
+    "s": [
+     "You want to go to the park.",
+     "First you cross the street. Then you turn right."
+    ],
+    "use": "and",
+    "ans": [
+     "Cross the street and (then |)turn right."
+    ],
+    "why": "Instrucciones = imperativos unidos con «and»."
+   }
+  ]
+ }
 };
 const FMT = {
   L:{i:'🎧',n:'Escucha',c:'Escucha y elige la respuesta correcta.',e:'Listen and choose the correct answer.'},
