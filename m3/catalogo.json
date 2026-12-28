@@ -1,197 +1,242 @@
 {
- "module": "Places",
- "emoji": "🗺️",
- "level": "a1",
- "antesNombre": "Transportation & Directions",
- "topics": [
-  "There is, there are: places",
-  "Instructions and directions",
-  "Comparatives",
-  "Superlatives",
-  "Me, him, her, them"
- ],
- "activities": [
-  {
-   "id": "story",
-   "type": "story",
-   "name": "Stories y Diálogos · Places",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m3/story.html"
-  },
-  {
-   "id": "reading",
-   "type": "reading",
-   "name": "Comprensión lectora · Places",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m3/reading.html"
-  },
-  {
-   "id": "listening",
-   "type": "listening",
-   "name": "Comprensión auditiva · Places",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m3/listening.html"
-  },
-  {
-   "id": "quizlet",
-   "type": "quizlet",
-   "name": "Quizlet · Vocabulario y escritura",
-   "open": true,
-   "quizVocabulario": "https://quizlet.com/pe/1211358770/a1m3-vocabulario-parte-1-flash-cards/?funnelUUID=c4c0b755-523d-4dcb-b48a-2e671534596d",
-   "quizVocabulario2": "https://quizlet.com/pe/1211363529/a1m3-vocabulario-parte-2-flash-cards/",
-   "quizOrdenar": "https://quizlet.com/pe/1211358937/m3-ordenar-a1_2026-flash-cards/?funnelUUID=70dcc6ee-0ece-413f-858d-93b368f130a2",
-   "quizTraducir": "https://quizlet.com/pe/1211359160/m3-traducir-a1_2026-flash-cards/?funnelUUID=edc18289-a7ce-4e48-9d52-5a01c12c986e"
-  },
-  {
-   "id": "a1-there-is-are-places-sum",
-   "type": "summary",
-   "name": "Resumen · There is, there are: places",
-   "group": "T1 · There is, there are: places",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/there-is-are-places.html",
-   "antes": [
-    "Daily life and responsibilities|sum-there-is-are",
-    "Daily Life & Personal Routines|sum-there-is-are"
-   ]
-  },
-  {
-   "id": "a1-there-is-are-places-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T1 · There is, there are: places",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/there-is-are-places/fill.html",
-   "antes": [
-    "Daily life and responsibilities|t3-fill",
-    "Daily Life & Personal Routines|t3-fill"
-   ]
-  },
-  {
-   "id": "a1-there-is-are-places-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T1 · There is, there are: places",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/there-is-are-places/identify.html",
-   "antes": [
-    "Daily life and responsibilities|t3-id",
-    "Daily Life & Personal Routines|t3-id"
-   ]
-  },
-  {
-   "id": "a1-there-is-are-places-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T1 · There is, there are: places",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/there-is-are-places/transform.html",
-   "antes": [
-    "Daily life and responsibilities|t3-tr",
-    "Daily Life & Personal Routines|t3-tr"
-   ]
-  },
-  {
-   "id": "a1-instructions-directions-sum",
-   "type": "summary",
-   "name": "Resumen · Instructions and directions",
-   "group": "T2 · Instructions and directions",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/instructions-directions.html",
-   "antes": [
-    "Daily life and responsibilities|sum-imperatives",
-    "Daily Life & Personal Routines|sum-imperatives"
-   ]
-  },
-  {
-   "id": "a1-instructions-directions-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T2 · Instructions and directions",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/instructions-directions/fill.html",
-   "antes": [
-    "Daily life and responsibilities|t1-fill",
-    "Daily Life & Personal Routines|t1-fill"
-   ]
-  },
-  {
-   "id": "a1-instructions-directions-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T2 · Instructions and directions",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/instructions-directions/identify.html",
-   "antes": [
-    "Daily life and responsibilities|t1-id",
-    "Daily Life & Personal Routines|t1-id"
-   ]
-  },
-  {
-   "id": "a1-instructions-directions-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T2 · Instructions and directions",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/instructions-directions/transform.html",
-   "antes": [
-    "Daily life and responsibilities|t1-tr",
-    "Daily Life & Personal Routines|t1-tr"
-   ]
-  },
-  {
-   "id": "a1-comparatives-sum",
-   "type": "summary",
-   "name": "Resumen · Comparatives",
-   "group": "T3 · Comparatives",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/comparatives.html"
-  },
-  {
-   "id": "a1-comparatives-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T3 · Comparatives",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/comparatives/fill.html"
-  },
-  {
-   "id": "a1-comparatives-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T3 · Comparatives",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/comparatives/identify.html"
-  },
-  {
-   "id": "a1-comparatives-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T3 · Comparatives",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/comparatives/transform.html"
-  },
-  {
-   "id": "a1-superlatives-sum",
-   "type": "summary",
-   "name": "Resumen · Superlatives",
-   "group": "T4 · Superlatives",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/superlatives.html"
-  },
-  {
-   "id": "a1-superlatives-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T4 · Superlatives",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/superlatives/fill.html"
-  },
-  {
-   "id": "a1-superlatives-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T4 · Superlatives",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/superlatives/identify.html"
-  },
-  {
-   "id": "a1-superlatives-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T4 · Superlatives",
-   "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/superlatives/transform.html"
-  },
-  {
-   "id": "a1-object-pronouns-sum",
-   "type": "summary",
-   "name": "Resumen · Me, him, her, them",
-   "group": "★ Me, him, her, them",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/object-pronouns.html"
-  }
- ]
+  "module": "Places",
+  "emoji": "🗺️",
+  "level": "a1",
+  "antesNombre": "Transportation & Directions",
+  "topics": [
+    "There is, there are: places",
+    "Instructions and directions",
+    "Comparatives",
+    "Superlatives",
+    "Me, him, her, them"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "name": "Stories y Diálogos · Places",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/story.html"
+    },
+    {
+      "id": "reading",
+      "type": "reading",
+      "name": "Comprensión lectora · Places",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/reading.html"
+    },
+    {
+      "id": "listening",
+      "type": "listening",
+      "name": "Comprensión auditiva · Places",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/listening.html"
+    },
+    {
+      "id": "quizlet",
+      "type": "quizlet",
+      "name": "Quizlet · Vocabulario y escritura",
+      "open": true,
+      "quizVocabulario": "https://quizlet.com/pe/1211358770/a1m3-vocabulario-parte-1-flash-cards/?funnelUUID=c4c0b755-523d-4dcb-b48a-2e671534596d",
+      "quizVocabulario2": "https://quizlet.com/pe/1211363529/a1m3-vocabulario-parte-2-flash-cards/",
+      "quizOrdenar": "https://quizlet.com/pe/1211358937/m3-ordenar-a1_2026-flash-cards/?funnelUUID=70dcc6ee-0ece-413f-858d-93b368f130a2",
+      "quizTraducir": "https://quizlet.com/pe/1211359160/m3-traducir-a1_2026-flash-cards/?funnelUUID=edc18289-a7ce-4e48-9d52-5a01c12c986e"
+    },
+    {
+      "id": "a1-there-is-are-places-sum",
+      "type": "summary",
+      "name": "Resumen · There is, there are: places",
+      "group": "T1 · There is, there are: places",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/there-is-are-places.html",
+      "antes": [
+        "Daily life and responsibilities|sum-there-is-are",
+        "Daily Life & Personal Routines|sum-there-is-are"
+      ]
+    },
+    {
+      "id": "a1-there-is-are-places-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T1 · There is, there are: places",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/there-is-are-places/fill.html",
+      "antes": [
+        "Daily life and responsibilities|t3-fill",
+        "Daily Life & Personal Routines|t3-fill"
+      ]
+    },
+    {
+      "id": "a1-there-is-are-places-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T1 · There is, there are: places",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/there-is-are-places/identify.html",
+      "antes": [
+        "Daily life and responsibilities|t3-id",
+        "Daily Life & Personal Routines|t3-id"
+      ]
+    },
+    {
+      "id": "a1-there-is-are-places-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T1 · There is, there are: places",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/there-is-are-places/transform.html",
+      "antes": [
+        "Daily life and responsibilities|t3-tr",
+        "Daily Life & Personal Routines|t3-tr"
+      ]
+    },
+    {
+      "id": "a1-instructions-directions-sum",
+      "type": "summary",
+      "name": "Resumen · Instructions and directions",
+      "group": "T2 · Instructions and directions",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/instructions-directions.html",
+      "antes": [
+        "Daily life and responsibilities|sum-imperatives",
+        "Daily Life & Personal Routines|sum-imperatives"
+      ]
+    },
+    {
+      "id": "a1-instructions-directions-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T2 · Instructions and directions",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/instructions-directions/fill.html",
+      "antes": [
+        "Daily life and responsibilities|t1-fill",
+        "Daily Life & Personal Routines|t1-fill"
+      ]
+    },
+    {
+      "id": "a1-instructions-directions-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T2 · Instructions and directions",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/instructions-directions/identify.html",
+      "antes": [
+        "Daily life and responsibilities|t1-id",
+        "Daily Life & Personal Routines|t1-id"
+      ]
+    },
+    {
+      "id": "a1-instructions-directions-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T2 · Instructions and directions",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/instructions-directions/transform.html",
+      "antes": [
+        "Daily life and responsibilities|t1-tr",
+        "Daily Life & Personal Routines|t1-tr"
+      ]
+    },
+    {
+      "id": "a1-comparatives-sum",
+      "type": "summary",
+      "name": "Resumen · Comparatives",
+      "group": "T3 · Comparatives",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/comparatives.html"
+    },
+    {
+      "id": "a1-comparatives-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T3 · Comparatives",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/comparatives/fill.html"
+    },
+    {
+      "id": "a1-comparatives-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T3 · Comparatives",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/comparatives/identify.html"
+    },
+    {
+      "id": "a1-comparatives-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T3 · Comparatives",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/comparatives/transform.html"
+    },
+    {
+      "id": "a1-superlatives-sum",
+      "type": "summary",
+      "name": "Resumen · Superlatives",
+      "group": "T4 · Superlatives",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/superlatives.html"
+    },
+    {
+      "id": "a1-superlatives-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T4 · Superlatives",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/superlatives/fill.html"
+    },
+    {
+      "id": "a1-superlatives-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T4 · Superlatives",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/superlatives/identify.html"
+    },
+    {
+      "id": "a1-superlatives-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T4 · Superlatives",
+      "url": "https://jucumenglishcenter.github.io/A1/m3/practicas/superlatives/transform.html"
+    },
+    {
+      "id": "a1-object-pronouns-sum",
+      "type": "summary",
+      "name": "Resumen · Me, him, her, them",
+      "group": "★ Me, him, her, them",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/object-pronouns.html"
+    },
+    {
+      "id": "act-escucha",
+      "type": "activity",
+      "name": "Escucha y resuelve",
+      "extra": true,
+      "hab": "E",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/actividades/escucha.html"
+    },
+    {
+      "id": "act-detectives",
+      "type": "activity",
+      "name": "Detectives de la story",
+      "extra": true,
+      "hab": "L",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/actividades/detectives.html"
+    },
+    {
+      "id": "act-caza",
+      "type": "activity",
+      "name": "Caza en el párrafo",
+      "extra": true,
+      "hab": "G",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/actividades/caza.html"
+    },
+    {
+      "id": "act-palabras",
+      "type": "activity",
+      "name": "Juega con las palabras",
+      "extra": true,
+      "hab": "V",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/actividades/palabras.html"
+    },
+    {
+      "id": "act-mensaje",
+      "type": "activity",
+      "name": "Arma el mensaje",
+      "extra": true,
+      "hab": "W",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m3/actividades/mensaje.html"
+    }
+  ]
 }

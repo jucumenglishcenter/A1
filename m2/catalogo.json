@@ -1,197 +1,242 @@
 {
- "module": "Shopping, food and services",
- "emoji": "🛍️",
- "level": "a1",
- "antesNombre": "Shopping, Services & Money",
- "topics": [
-  "A, an, some, any",
-  "How much, how many",
-  "Requests and offers",
-  "Mine, yours, whose"
- ],
- "activities": [
-  {
-   "id": "story",
-   "type": "story",
-   "name": "Stories y Diálogos · Shopping, food and services",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m2/story.html"
-  },
-  {
-   "id": "reading",
-   "type": "reading",
-   "name": "Comprensión lectora · Shopping, food and services",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m2/reading.html"
-  },
-  {
-   "id": "listening",
-   "type": "listening",
-   "name": "Comprensión auditiva · Shopping, food and services",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m2/listening.html"
-  },
-  {
-   "id": "quizlet",
-   "type": "quizlet",
-   "name": "Quizlet · Vocabulario Shopping, Services & Money",
-   "open": true,
-   "quizVocabulario": "https://quizlet.com/pe/1185967129/vocabulario-1-a1_2026-flash-cards/?funnelUUID=b12ec622-6e49-4be0-8fb4-5b5c960788d0",
-   "quizVocabulario2": "https://quizlet.com/pe/1185967419/vocabulario-2-a1_2026-flash-cards/?funnelUUID=02586a25-2db5-4870-9f79-977fd75c0fd4",
-   "quizTraducir": "https://quizlet.com/pe/1185968216/m2-traducir-a1_2026-flash-cards/?funnelUUID=56541435-865b-460a-b893-6b190c927ed0",
-   "quizOrdenar": "https://quizlet.com/pe/1185967983/m1-ordenar-a1_2026-flash-cards/?funnelUUID=d54f2812-c21c-42be-bc39-665d5125a62c"
-  },
-  {
-   "id": "a1-some-any-sum",
-   "type": "summary",
-   "name": "Resumen · A, an, some, any",
-   "group": "T1 · A, an, some, any",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/some-any.html",
-   "antes": [
-    "Places|sum-some-any",
-    "Transportation & Directions|sum-some-any",
-    "Places|sum-countable-uncountable",
-    "Transportation & Directions|sum-countable-uncountable"
-   ]
-  },
-  {
-   "id": "a1-some-any-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T1 · A, an, some, any",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/some-any/fill.html",
-   "antes": [
-    "Places|g2-fill",
-    "Transportation & Directions|g2-fill",
-    "Places|g1-fill",
-    "Transportation & Directions|g1-fill"
-   ]
-  },
-  {
-   "id": "a1-some-any-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T1 · A, an, some, any",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/some-any/identify.html",
-   "antes": [
-    "Places|g2-id",
-    "Transportation & Directions|g2-id",
-    "Places|g1-id",
-    "Transportation & Directions|g1-id"
-   ]
-  },
-  {
-   "id": "a1-some-any-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T1 · A, an, some, any",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/some-any/transform.html",
-   "antes": [
-    "Places|g2-tr",
-    "Transportation & Directions|g2-tr",
-    "Places|g1-tr",
-    "Transportation & Directions|g1-tr"
-   ]
-  },
-  {
-   "id": "a1-how-much-how-many-sum",
-   "type": "summary",
-   "name": "Resumen · How much, how many",
-   "group": "T2 · How much, how many",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/how-much-how-many.html",
-   "antes": [
-    "Places|sum-how-much-how-many",
-    "Transportation & Directions|sum-how-much-how-many"
-   ]
-  },
-  {
-   "id": "a1-how-much-how-many-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T2 · How much, how many",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/how-much-how-many/fill.html",
-   "antes": [
-    "Places|g1-fill",
-    "Transportation & Directions|g1-fill"
-   ]
-  },
-  {
-   "id": "a1-how-much-how-many-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T2 · How much, how many",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/how-much-how-many/identify.html",
-   "antes": [
-    "Places|g1-id",
-    "Transportation & Directions|g1-id"
-   ]
-  },
-  {
-   "id": "a1-how-much-how-many-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T2 · How much, how many",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/how-much-how-many/transform.html",
-   "antes": [
-    "Places|g1-tr",
-    "Transportation & Directions|g1-tr"
-   ]
-  },
-  {
-   "id": "a1-requests-offers-sum",
-   "type": "summary",
-   "name": "Resumen · Requests and offers",
-   "group": "T3 · Requests and offers",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/requests-offers.html"
-  },
-  {
-   "id": "a1-requests-offers-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T3 · Requests and offers",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/requests-offers/fill.html"
-  },
-  {
-   "id": "a1-requests-offers-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T3 · Requests and offers",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/requests-offers/identify.html"
-  },
-  {
-   "id": "a1-requests-offers-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T3 · Requests and offers",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/requests-offers/transform.html"
-  },
-  {
-   "id": "a1-possessives-sum",
-   "type": "summary",
-   "name": "Resumen · Mine, yours, whose",
-   "group": "T4 · Mine, yours, whose",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/possessives.html"
-  },
-  {
-   "id": "a1-possessives-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T4 · Mine, yours, whose",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/possessives/fill.html"
-  },
-  {
-   "id": "a1-possessives-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T4 · Mine, yours, whose",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/possessives/identify.html"
-  },
-  {
-   "id": "a1-possessives-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T4 · Mine, yours, whose",
-   "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/possessives/transform.html"
-  }
- ]
+  "module": "Shopping, food and services",
+  "emoji": "🛍️",
+  "level": "a1",
+  "antesNombre": "Shopping, Services & Money",
+  "topics": [
+    "A, an, some, any",
+    "How much, how many",
+    "Requests and offers",
+    "Mine, yours, whose"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "name": "Stories y Diálogos · Shopping, food and services",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/story.html"
+    },
+    {
+      "id": "reading",
+      "type": "reading",
+      "name": "Comprensión lectora · Shopping, food and services",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/reading.html"
+    },
+    {
+      "id": "listening",
+      "type": "listening",
+      "name": "Comprensión auditiva · Shopping, food and services",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/listening.html"
+    },
+    {
+      "id": "quizlet",
+      "type": "quizlet",
+      "name": "Quizlet · Vocabulario Shopping, Services & Money",
+      "open": true,
+      "quizVocabulario": "https://quizlet.com/pe/1185967129/vocabulario-1-a1_2026-flash-cards/?funnelUUID=b12ec622-6e49-4be0-8fb4-5b5c960788d0",
+      "quizVocabulario2": "https://quizlet.com/pe/1185967419/vocabulario-2-a1_2026-flash-cards/?funnelUUID=02586a25-2db5-4870-9f79-977fd75c0fd4",
+      "quizTraducir": "https://quizlet.com/pe/1185968216/m2-traducir-a1_2026-flash-cards/?funnelUUID=56541435-865b-460a-b893-6b190c927ed0",
+      "quizOrdenar": "https://quizlet.com/pe/1185967983/m1-ordenar-a1_2026-flash-cards/?funnelUUID=d54f2812-c21c-42be-bc39-665d5125a62c"
+    },
+    {
+      "id": "a1-some-any-sum",
+      "type": "summary",
+      "name": "Resumen · A, an, some, any",
+      "group": "T1 · A, an, some, any",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/some-any.html",
+      "antes": [
+        "Places|sum-some-any",
+        "Transportation & Directions|sum-some-any",
+        "Places|sum-countable-uncountable",
+        "Transportation & Directions|sum-countable-uncountable"
+      ]
+    },
+    {
+      "id": "a1-some-any-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T1 · A, an, some, any",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/some-any/fill.html",
+      "antes": [
+        "Places|g2-fill",
+        "Transportation & Directions|g2-fill",
+        "Places|g1-fill",
+        "Transportation & Directions|g1-fill"
+      ]
+    },
+    {
+      "id": "a1-some-any-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T1 · A, an, some, any",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/some-any/identify.html",
+      "antes": [
+        "Places|g2-id",
+        "Transportation & Directions|g2-id",
+        "Places|g1-id",
+        "Transportation & Directions|g1-id"
+      ]
+    },
+    {
+      "id": "a1-some-any-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T1 · A, an, some, any",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/some-any/transform.html",
+      "antes": [
+        "Places|g2-tr",
+        "Transportation & Directions|g2-tr",
+        "Places|g1-tr",
+        "Transportation & Directions|g1-tr"
+      ]
+    },
+    {
+      "id": "a1-how-much-how-many-sum",
+      "type": "summary",
+      "name": "Resumen · How much, how many",
+      "group": "T2 · How much, how many",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/how-much-how-many.html",
+      "antes": [
+        "Places|sum-how-much-how-many",
+        "Transportation & Directions|sum-how-much-how-many"
+      ]
+    },
+    {
+      "id": "a1-how-much-how-many-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T2 · How much, how many",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/how-much-how-many/fill.html",
+      "antes": [
+        "Places|g1-fill",
+        "Transportation & Directions|g1-fill"
+      ]
+    },
+    {
+      "id": "a1-how-much-how-many-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T2 · How much, how many",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/how-much-how-many/identify.html",
+      "antes": [
+        "Places|g1-id",
+        "Transportation & Directions|g1-id"
+      ]
+    },
+    {
+      "id": "a1-how-much-how-many-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T2 · How much, how many",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/how-much-how-many/transform.html",
+      "antes": [
+        "Places|g1-tr",
+        "Transportation & Directions|g1-tr"
+      ]
+    },
+    {
+      "id": "a1-requests-offers-sum",
+      "type": "summary",
+      "name": "Resumen · Requests and offers",
+      "group": "T3 · Requests and offers",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/requests-offers.html"
+    },
+    {
+      "id": "a1-requests-offers-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T3 · Requests and offers",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/requests-offers/fill.html"
+    },
+    {
+      "id": "a1-requests-offers-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T3 · Requests and offers",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/requests-offers/identify.html"
+    },
+    {
+      "id": "a1-requests-offers-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T3 · Requests and offers",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/requests-offers/transform.html"
+    },
+    {
+      "id": "a1-possessives-sum",
+      "type": "summary",
+      "name": "Resumen · Mine, yours, whose",
+      "group": "T4 · Mine, yours, whose",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/possessives.html"
+    },
+    {
+      "id": "a1-possessives-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T4 · Mine, yours, whose",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/possessives/fill.html"
+    },
+    {
+      "id": "a1-possessives-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T4 · Mine, yours, whose",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/possessives/identify.html"
+    },
+    {
+      "id": "a1-possessives-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T4 · Mine, yours, whose",
+      "url": "https://jucumenglishcenter.github.io/A1/m2/practicas/possessives/transform.html"
+    },
+    {
+      "id": "act-escucha",
+      "type": "activity",
+      "name": "Escucha y resuelve",
+      "extra": true,
+      "hab": "E",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/actividades/escucha.html"
+    },
+    {
+      "id": "act-detectives",
+      "type": "activity",
+      "name": "Detectives de la story",
+      "extra": true,
+      "hab": "L",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/actividades/detectives.html"
+    },
+    {
+      "id": "act-caza",
+      "type": "activity",
+      "name": "Caza en el párrafo",
+      "extra": true,
+      "hab": "G",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/actividades/caza.html"
+    },
+    {
+      "id": "act-palabras",
+      "type": "activity",
+      "name": "Juega con las palabras",
+      "extra": true,
+      "hab": "V",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/actividades/palabras.html"
+    },
+    {
+      "id": "act-mensaje",
+      "type": "activity",
+      "name": "Arma el mensaje",
+      "extra": true,
+      "hab": "W",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m2/actividades/mensaje.html"
+    }
+  ]
 }

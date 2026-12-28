@@ -1,288 +1,333 @@
 {
- "module": "Daily life and responsibilities",
- "emoji": "🌅",
- "level": "a1",
- "antesNombre": "Daily Life & Personal Routines",
- "topics": [
-  "Adverbs of frequency",
-  "Negatives and questions",
-  "Routine or now?",
-  "Have to, don’t have to",
-  "Should, shouldn’t",
-  "Before, after, from… to"
- ],
- "activities": [
-  {
-   "id": "story",
-   "type": "story",
-   "name": "Stories y Diálogos · Daily life and responsibilities",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m1/story.html"
-  },
-  {
-   "id": "reading",
-   "type": "reading",
-   "name": "Comprensión lectora · Daily life and responsibilities",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m1/reading.html"
-  },
-  {
-   "id": "listening",
-   "type": "listening",
-   "name": "Comprensión auditiva · Daily life and responsibilities",
-   "open": true,
-   "url": "https://jucumenglishcenter.github.io/A1/m1/listening.html"
-  },
-  {
-   "id": "quizlet",
-   "type": "quizlet",
-   "name": "Quizlet · Vocabulario Daily Life & Personal Routines",
-   "open": true,
-   "quizVocabulario": "https://quizlet.com/pe/1159987427/a1-vocabulario-1-eng-es-flash-cards/?funnelUUID=62937987-8606-4027-9022-6a915d275f0f",
-   "quizVocabulario2": "https://quizlet.com/pe/1156003746/a1-vocabulario-2-eng-es-flash-cards/?funnelUUID=7e1f6a6a-72d1-489e-8626-6d73d0d36f1f",
-   "quizTraducir": "https://quizlet.com/pe/1156004062/a1-escritura-traducir-flash-cards/?funnelUUID=7d886dca-fc1b-4fec-8029-a6318fef4bf3",
-   "quizOrdenar": "https://quizlet.com/pe/1156003850/a1-escritura-ordenar-flash-cards/?funnelUUID=6ad24e8c-9c2d-4055-800b-4ecc1ce39fe6"
-  },
-  {
-   "id": "a1-adverbs-of-frequency-sum",
-   "type": "summary",
-   "name": "Resumen · Adverbs of frequency",
-   "group": "T1 · Adverbs of frequency",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/adverbs-of-frequency.html",
-   "antes": [
-    "Shopping, food and services|sum-adverbs-frequency",
-    "Shopping, Services & Money|sum-adverbs-frequency",
-    "Shopping, food and services|sum-word-order",
-    "Shopping, Services & Money|sum-word-order"
-   ]
-  },
-  {
-   "id": "a1-adverbs-of-frequency-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T1 · Adverbs of frequency",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/adverbs-of-frequency/fill.html",
-   "antes": [
-    "Shopping, food and services|t1-fill",
-    "Shopping, Services & Money|t1-fill"
-   ]
-  },
-  {
-   "id": "a1-adverbs-of-frequency-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T1 · Adverbs of frequency",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/adverbs-of-frequency/identify.html",
-   "antes": [
-    "Shopping, food and services|t1-id",
-    "Shopping, Services & Money|t1-id"
-   ]
-  },
-  {
-   "id": "a1-adverbs-of-frequency-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T1 · Adverbs of frequency",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/adverbs-of-frequency/transform.html",
-   "antes": [
-    "Shopping, food and services|t1-tr",
-    "Shopping, Services & Money|t1-tr"
-   ]
-  },
-  {
-   "id": "a1-negatives-and-questions-sum",
-   "type": "summary",
-   "name": "Resumen · Negatives and questions",
-   "group": "T2 · Negatives and questions",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/negatives-and-questions.html",
-   "antes": [
-    "Shopping, food and services|sum-present-simple-neg",
-    "Shopping, Services & Money|sum-present-simple-neg",
-    "Shopping, food and services|sum-present-simple-q",
-    "Shopping, Services & Money|sum-present-simple-q"
-   ]
-  },
-  {
-   "id": "a1-negatives-and-questions-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T2 · Negatives and questions",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/negatives-and-questions/fill.html",
-   "antes": [
-    "Shopping, food and services|t6-fill",
-    "Shopping, Services & Money|t6-fill",
-    "Shopping, food and services|t7-fill",
-    "Shopping, Services & Money|t7-fill"
-   ]
-  },
-  {
-   "id": "a1-negatives-and-questions-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T2 · Negatives and questions",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/negatives-and-questions/identify.html",
-   "antes": [
-    "Shopping, food and services|t6-id",
-    "Shopping, Services & Money|t6-id",
-    "Shopping, food and services|t7-id",
-    "Shopping, Services & Money|t7-id"
-   ]
-  },
-  {
-   "id": "a1-negatives-and-questions-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T2 · Negatives and questions",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/negatives-and-questions/transform.html",
-   "antes": [
-    "Shopping, food and services|t6-tr",
-    "Shopping, Services & Money|t6-tr",
-    "Shopping, food and services|t7-tr",
-    "Shopping, Services & Money|t7-tr"
-   ]
-  },
-  {
-   "id": "a1-routine-or-now-sum",
-   "type": "summary",
-   "name": "Resumen · Routine or now?",
-   "group": "T3 · Routine or now?",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/routine-or-now.html",
-   "antes": [
-    "Shopping, food and services|sum-present-continuous",
-    "Shopping, Services & Money|sum-present-continuous"
-   ]
-  },
-  {
-   "id": "a1-routine-or-now-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T3 · Routine or now?",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/routine-or-now/fill.html",
-   "antes": [
-    "Shopping, food and services|t3-fill",
-    "Shopping, Services & Money|t3-fill"
-   ]
-  },
-  {
-   "id": "a1-routine-or-now-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T3 · Routine or now?",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/routine-or-now/identify.html",
-   "antes": [
-    "Shopping, food and services|t3-id",
-    "Shopping, Services & Money|t3-id"
-   ]
-  },
-  {
-   "id": "a1-routine-or-now-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T3 · Routine or now?",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/routine-or-now/transform.html",
-   "antes": [
-    "Shopping, food and services|t3-tr",
-    "Shopping, Services & Money|t3-tr"
-   ]
-  },
-  {
-   "id": "a1-have-to-sum",
-   "type": "summary",
-   "name": "Resumen · Have to, don’t have to",
-   "group": "T4 · Have to, don’t have to",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/have-to.html",
-   "antes": [
-    "Places|sum-have-to",
-    "Transportation & Directions|sum-have-to"
-   ]
-  },
-  {
-   "id": "a1-have-to-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T4 · Have to, don’t have to",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/have-to/fill.html",
-   "antes": [
-    "Places|g4-fill",
-    "Transportation & Directions|g4-fill"
-   ]
-  },
-  {
-   "id": "a1-have-to-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T4 · Have to, don’t have to",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/have-to/identify.html",
-   "antes": [
-    "Places|g4-id",
-    "Transportation & Directions|g4-id"
-   ]
-  },
-  {
-   "id": "a1-have-to-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T4 · Have to, don’t have to",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/have-to/transform.html",
-   "antes": [
-    "Places|g4-tr",
-    "Transportation & Directions|g4-tr"
-   ]
-  },
-  {
-   "id": "a1-should-sum",
-   "type": "summary",
-   "name": "Resumen · Should, shouldn’t",
-   "group": "T5 · Should, shouldn’t",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/should.html",
-   "antes": [
-    "Places|sum-should",
-    "Transportation & Directions|sum-should"
-   ]
-  },
-  {
-   "id": "a1-should-fill",
-   "type": "grammar",
-   "name": "Fill in",
-   "group": "T5 · Should, shouldn’t",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/should/fill.html",
-   "antes": [
-    "Places|g4-fill",
-    "Transportation & Directions|g4-fill"
-   ]
-  },
-  {
-   "id": "a1-should-id",
-   "type": "grammar",
-   "name": "Identification",
-   "group": "T5 · Should, shouldn’t",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/should/identify.html",
-   "antes": [
-    "Places|g4-id",
-    "Transportation & Directions|g4-id"
-   ]
-  },
-  {
-   "id": "a1-should-tr",
-   "type": "grammar",
-   "name": "Transform",
-   "group": "T5 · Should, shouldn’t",
-   "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/should/transform.html",
-   "antes": [
-    "Places|g4-tr",
-    "Transportation & Directions|g4-tr"
-   ]
-  },
-  {
-   "id": "a1-prepositions-of-time-sum",
-   "type": "summary",
-   "name": "Resumen · Before, after, from… to",
-   "group": "★ Before, after, from… to",
-   "url": "https://jucumenglishcenter.github.io/A1/resumenes/prepositions-of-time.html",
-   "antes": [
-    "Shopping, food and services|sum-prepositions",
-    "Shopping, Services & Money|sum-prepositions"
-   ]
-  }
- ]
+  "module": "Daily life and responsibilities",
+  "emoji": "🌅",
+  "level": "a1",
+  "antesNombre": "Daily Life & Personal Routines",
+  "topics": [
+    "Adverbs of frequency",
+    "Negatives and questions",
+    "Routine or now?",
+    "Have to, don’t have to",
+    "Should, shouldn’t",
+    "Before, after, from… to"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "name": "Stories y Diálogos · Daily life and responsibilities",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/story.html"
+    },
+    {
+      "id": "reading",
+      "type": "reading",
+      "name": "Comprensión lectora · Daily life and responsibilities",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/reading.html"
+    },
+    {
+      "id": "listening",
+      "type": "listening",
+      "name": "Comprensión auditiva · Daily life and responsibilities",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/listening.html"
+    },
+    {
+      "id": "quizlet",
+      "type": "quizlet",
+      "name": "Quizlet · Vocabulario Daily Life & Personal Routines",
+      "open": true,
+      "quizVocabulario": "https://quizlet.com/pe/1159987427/a1-vocabulario-1-eng-es-flash-cards/?funnelUUID=62937987-8606-4027-9022-6a915d275f0f",
+      "quizVocabulario2": "https://quizlet.com/pe/1156003746/a1-vocabulario-2-eng-es-flash-cards/?funnelUUID=7e1f6a6a-72d1-489e-8626-6d73d0d36f1f",
+      "quizTraducir": "https://quizlet.com/pe/1156004062/a1-escritura-traducir-flash-cards/?funnelUUID=7d886dca-fc1b-4fec-8029-a6318fef4bf3",
+      "quizOrdenar": "https://quizlet.com/pe/1156003850/a1-escritura-ordenar-flash-cards/?funnelUUID=6ad24e8c-9c2d-4055-800b-4ecc1ce39fe6"
+    },
+    {
+      "id": "a1-adverbs-of-frequency-sum",
+      "type": "summary",
+      "name": "Resumen · Adverbs of frequency",
+      "group": "T1 · Adverbs of frequency",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/adverbs-of-frequency.html",
+      "antes": [
+        "Shopping, food and services|sum-adverbs-frequency",
+        "Shopping, Services & Money|sum-adverbs-frequency",
+        "Shopping, food and services|sum-word-order",
+        "Shopping, Services & Money|sum-word-order"
+      ]
+    },
+    {
+      "id": "a1-adverbs-of-frequency-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T1 · Adverbs of frequency",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/adverbs-of-frequency/fill.html",
+      "antes": [
+        "Shopping, food and services|t1-fill",
+        "Shopping, Services & Money|t1-fill"
+      ]
+    },
+    {
+      "id": "a1-adverbs-of-frequency-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T1 · Adverbs of frequency",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/adverbs-of-frequency/identify.html",
+      "antes": [
+        "Shopping, food and services|t1-id",
+        "Shopping, Services & Money|t1-id"
+      ]
+    },
+    {
+      "id": "a1-adverbs-of-frequency-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T1 · Adverbs of frequency",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/adverbs-of-frequency/transform.html",
+      "antes": [
+        "Shopping, food and services|t1-tr",
+        "Shopping, Services & Money|t1-tr"
+      ]
+    },
+    {
+      "id": "a1-negatives-and-questions-sum",
+      "type": "summary",
+      "name": "Resumen · Negatives and questions",
+      "group": "T2 · Negatives and questions",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/negatives-and-questions.html",
+      "antes": [
+        "Shopping, food and services|sum-present-simple-neg",
+        "Shopping, Services & Money|sum-present-simple-neg",
+        "Shopping, food and services|sum-present-simple-q",
+        "Shopping, Services & Money|sum-present-simple-q"
+      ]
+    },
+    {
+      "id": "a1-negatives-and-questions-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T2 · Negatives and questions",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/negatives-and-questions/fill.html",
+      "antes": [
+        "Shopping, food and services|t6-fill",
+        "Shopping, Services & Money|t6-fill",
+        "Shopping, food and services|t7-fill",
+        "Shopping, Services & Money|t7-fill"
+      ]
+    },
+    {
+      "id": "a1-negatives-and-questions-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T2 · Negatives and questions",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/negatives-and-questions/identify.html",
+      "antes": [
+        "Shopping, food and services|t6-id",
+        "Shopping, Services & Money|t6-id",
+        "Shopping, food and services|t7-id",
+        "Shopping, Services & Money|t7-id"
+      ]
+    },
+    {
+      "id": "a1-negatives-and-questions-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T2 · Negatives and questions",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/negatives-and-questions/transform.html",
+      "antes": [
+        "Shopping, food and services|t6-tr",
+        "Shopping, Services & Money|t6-tr",
+        "Shopping, food and services|t7-tr",
+        "Shopping, Services & Money|t7-tr"
+      ]
+    },
+    {
+      "id": "a1-routine-or-now-sum",
+      "type": "summary",
+      "name": "Resumen · Routine or now?",
+      "group": "T3 · Routine or now?",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/routine-or-now.html",
+      "antes": [
+        "Shopping, food and services|sum-present-continuous",
+        "Shopping, Services & Money|sum-present-continuous"
+      ]
+    },
+    {
+      "id": "a1-routine-or-now-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T3 · Routine or now?",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/routine-or-now/fill.html",
+      "antes": [
+        "Shopping, food and services|t3-fill",
+        "Shopping, Services & Money|t3-fill"
+      ]
+    },
+    {
+      "id": "a1-routine-or-now-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T3 · Routine or now?",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/routine-or-now/identify.html",
+      "antes": [
+        "Shopping, food and services|t3-id",
+        "Shopping, Services & Money|t3-id"
+      ]
+    },
+    {
+      "id": "a1-routine-or-now-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T3 · Routine or now?",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/routine-or-now/transform.html",
+      "antes": [
+        "Shopping, food and services|t3-tr",
+        "Shopping, Services & Money|t3-tr"
+      ]
+    },
+    {
+      "id": "a1-have-to-sum",
+      "type": "summary",
+      "name": "Resumen · Have to, don’t have to",
+      "group": "T4 · Have to, don’t have to",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/have-to.html",
+      "antes": [
+        "Places|sum-have-to",
+        "Transportation & Directions|sum-have-to"
+      ]
+    },
+    {
+      "id": "a1-have-to-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T4 · Have to, don’t have to",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/have-to/fill.html",
+      "antes": [
+        "Places|g4-fill",
+        "Transportation & Directions|g4-fill"
+      ]
+    },
+    {
+      "id": "a1-have-to-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T4 · Have to, don’t have to",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/have-to/identify.html",
+      "antes": [
+        "Places|g4-id",
+        "Transportation & Directions|g4-id"
+      ]
+    },
+    {
+      "id": "a1-have-to-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T4 · Have to, don’t have to",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/have-to/transform.html",
+      "antes": [
+        "Places|g4-tr",
+        "Transportation & Directions|g4-tr"
+      ]
+    },
+    {
+      "id": "a1-should-sum",
+      "type": "summary",
+      "name": "Resumen · Should, shouldn’t",
+      "group": "T5 · Should, shouldn’t",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/should.html",
+      "antes": [
+        "Places|sum-should",
+        "Transportation & Directions|sum-should"
+      ]
+    },
+    {
+      "id": "a1-should-fill",
+      "type": "grammar",
+      "name": "Fill in",
+      "group": "T5 · Should, shouldn’t",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/should/fill.html",
+      "antes": [
+        "Places|g4-fill",
+        "Transportation & Directions|g4-fill"
+      ]
+    },
+    {
+      "id": "a1-should-id",
+      "type": "grammar",
+      "name": "Identification",
+      "group": "T5 · Should, shouldn’t",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/should/identify.html",
+      "antes": [
+        "Places|g4-id",
+        "Transportation & Directions|g4-id"
+      ]
+    },
+    {
+      "id": "a1-should-tr",
+      "type": "grammar",
+      "name": "Transform",
+      "group": "T5 · Should, shouldn’t",
+      "url": "https://jucumenglishcenter.github.io/A1/m1/practicas/should/transform.html",
+      "antes": [
+        "Places|g4-tr",
+        "Transportation & Directions|g4-tr"
+      ]
+    },
+    {
+      "id": "a1-prepositions-of-time-sum",
+      "type": "summary",
+      "name": "Resumen · Before, after, from… to",
+      "group": "★ Before, after, from… to",
+      "url": "https://jucumenglishcenter.github.io/A1/resumenes/prepositions-of-time.html",
+      "antes": [
+        "Shopping, food and services|sum-prepositions",
+        "Shopping, Services & Money|sum-prepositions"
+      ]
+    },
+    {
+      "id": "act-escucha",
+      "type": "activity",
+      "name": "Escucha y resuelve",
+      "extra": true,
+      "hab": "E",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/actividades/escucha.html"
+    },
+    {
+      "id": "act-detectives",
+      "type": "activity",
+      "name": "Detectives de la story",
+      "extra": true,
+      "hab": "L",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/actividades/detectives.html"
+    },
+    {
+      "id": "act-caza",
+      "type": "activity",
+      "name": "Caza en el párrafo",
+      "extra": true,
+      "hab": "G",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/actividades/caza.html"
+    },
+    {
+      "id": "act-palabras",
+      "type": "activity",
+      "name": "Juega con las palabras",
+      "extra": true,
+      "hab": "V",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/actividades/palabras.html"
+    },
+    {
+      "id": "act-mensaje",
+      "type": "activity",
+      "name": "Arma el mensaje",
+      "extra": true,
+      "hab": "W",
+      "open": true,
+      "url": "https://jucumenglishcenter.github.io/A1/m1/actividades/mensaje.html"
+    }
+  ]
 }
